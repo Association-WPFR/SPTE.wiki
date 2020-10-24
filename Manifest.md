@@ -4,7 +4,7 @@ Le manifest d’SPTE déclare une même URL dans 2 clés :
 
 ```javascript
 "page_action": {
-    "show_matches": ["https://translate.wordpress.org/*"]
+"show_matches": ["https://translate.wordpress.org/*"]
 },```  
 pour demander au navigateur de n’afficher le logo de l’extension que sur ces adresses web.
 

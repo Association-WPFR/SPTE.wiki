@@ -16,53 +16,53 @@ Détecte les mots déconseillés ou mal orthographiés.
 [rgxSingleQuotes](rgxSingleQuotes)  
 Détecte les apostrophes droites `'`
 
-[rgxSlash](rgxSlash)
+[rgxSlash](rgxSlash)  
 Détecte la barre oblique (slash ou divisé) `/`
 
-[rgxOpenHook](rgxOpenHook)
+[rgxOpenHook](rgxOpenHook)  
 Détecte le crochet ouvrant `[`
 
-[rgxOpenParenthesis](rgxOpenParenthesis)
+[rgxOpenParenthesis](rgxOpenParenthesis)  
 Détecte la parenthèse ouvrante `(`
 
-[rgxOpenBrace](rgxOpenBrace)
+[rgxOpenBrace](rgxOpenBrace)  
 Détecte l’accolade ouvrante `{`
 
-[rgxSpaceAfter](rgxSpaceAfter)
+[rgxSpaceAfter](rgxSpaceAfter)  
 sera modifiée
 
-[rgxPeriod](rgxPeriod)
+[rgxPeriod](rgxPeriod)  
 Détecte le point `.`
 
-[rgxComma](rgxComma)
+[rgxComma](rgxComma)  
 Détecte la virgule `,`
 
-[rgxCloseHook](rgxCloseHook)
+[rgxCloseHook](rgxCloseHook)  
 Détecte le crochet fermant `]`
 
-[rgxCloseParenthesis](rgxCloseParenthesis)
+[rgxCloseParenthesis](rgxCloseParenthesis)  
 Détecte la parenthèse fermante `)`
 
-[rgxCloseBrace](rgxCloseBrace)
+[rgxCloseBrace](rgxCloseBrace)  
 Détecte l’accolade fermante `}`
 
-[rgxExclamationPoint](rgxExclamationPoint)
+[rgxExclamationPoint](rgxExclamationPoint)  
 Détecte le point d’exclamation `!`
 
-[rgxPlusSign](rgxPlusSign)
+[rgxPlusSign](rgxPlusSign)  
 Détecte le signe plus `+`
 
-[rgxQuestionMark](rgxQuestionMark)
+[rgxQuestionMark](rgxQuestionMark)  
 Détecte le point d’interrogation `?`
 
-[rgxColon](rgxColon)
+[rgxColon](rgxColon)  
 Détecte les deux points `:`
 
-[rgxSemiColon](rgxSemiColon)
+[rgxSemiColon](rgxSemiColon)  
 Détecte le point virgule `;`
 
-[rgxClosingFrQuote](rgxClosingFrQuote)
+[rgxClosingFrQuote](rgxClosingFrQuote)  
 Détecte le guillemet français fermant `»`
 
-[rgxOpenFrQuote](rgxOpenFrQuote)
+[rgxOpenFrQuote](rgxOpenFrQuote)  
 Détecte le guillemet français ouvrant `«`

@@ -23,27 +23,46 @@ Détecte la barre oblique (slash ou divisé) `/`
 Détecte le crochet ouvrant `[`
 
 [rgxOpenParenthesis](rgxOpenParenthesis)
+Détecte la parenthèse ouvrante `(`
 
 [rgxOpenBrace](rgxOpenBrace)
+Détecte l’accolade ouvrante `{`
 
 [rgxSpaceAfter](rgxSpaceAfter)
+sera modifiée
 
 [rgxPeriod](rgxPeriod)
+Détecte le point `.`
 
 [rgxComma](rgxComma)
+Détecte la virgule `,`
 
 [rgxCloseHook](rgxCloseHook)
+Détecte le crochet fermant `]`
 
 [rgxCloseParenthesis](rgxCloseParenthesis)
+Détecte la parenthèse fermante `)`
 
 [rgxCloseBrace](rgxCloseBrace)
+Détecte l’accolade fermante `}`
 
 [rgxExclamationPoint](rgxExclamationPoint)
+Détecte le point d’exclamation `!`
+
+[rgxPlusSign](rgxPlusSign)
+Détecte le signe plus `+`
 
 [rgxQuestionMark](rgxQuestionMark)
+Détecte le point d’interrogation `?`
+
+[rgxColon](rgxColon)
+Détecte les deux points `:`
 
 [rgxSemiColon](rgxSemiColon)
+Détecte le point virgule `;`
 
 [rgxClosingFrQuote](rgxClosingFrQuote)
+Détecte le guillemet français fermant `»`
 
 [rgxOpenFrQuote](rgxOpenFrQuote)
+Détecte le guillemet français ouvrant `«`

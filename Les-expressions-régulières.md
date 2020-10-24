@@ -1,2 +1,2 @@
-## `const rgxBadWords`
+### const rgxBadWords
 

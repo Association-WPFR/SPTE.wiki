@@ -11,3 +11,10 @@ Le fichier des données, appelé data.js, contient 3 types d’informations :
 * chaque caractère spécial analysé par SPTE
 * un tableau nommé `fileExtensions` qui contient les extensions de fichiers pour lesquelles SPTE ne doit pas surligner le point lorsqu’il est accolé
 
+La page des issues sur laquelle vous pouvez :  
+* voir si une issue a déjà été créée
+* voir les prochaines corrections ou évolutions
+* créer une issue
+
+
+

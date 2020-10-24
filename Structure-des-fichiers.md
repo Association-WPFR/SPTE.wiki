@@ -13,7 +13,9 @@ Styles utilisés par SPTE.
 Expressions régulières.
 
 ## data.js
-Données : tous les mots et caractères analysés par SPTE.
+Données : tous les mots et caractères analysés par SPTE.
 
-
-# Cas spécifiques des webextensions
+## Spécificités des WebExtensions :
+Les fichiers sont déclarés dans la clé `content_scripts`.
+Les fichiers sont injectés dans la page dans l’ordre indiqué dans la clé `content_scripts` ce qui permet à un script d’accéder aux variables et fonctions déclarées dans le script précédent.
+ 

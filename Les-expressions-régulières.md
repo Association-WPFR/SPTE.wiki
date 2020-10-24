@@ -1,4 +1,4 @@
-Les expressions régulières utilisées sont situées dans le fichier [regex.js](https://github.com/webaxones/spte/blob/master/regex.js)
+Les expressions régulières sont situées dans le fichier [regex.js](https://github.com/webaxones/spte/blob/master/regex.js)
 
 Elles traitent les données en provenance de la constante `data` déclarée dans le fichier [data.js](https://github.com/webaxones/spte/blob/master/data.js)
 

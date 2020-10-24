@@ -6,3 +6,10 @@ Regex générée (limitée à 2 mots pour l’exemple) :
 ```
 /(?<=[\s,.:;"']|^)email(?=[\s,.:;"']|$)|(?<=[\s,.:;"']|^)emails(?=[\s,.:;"']|$)/gim
 ```
+**Règle typographique :**  
+Les traducteurs doivent suivre les indications du [glossaire officiel](https://translate.wordpress.org/locale/fr/default/glossary/) et bien évidemment respecter la langue française.
+
+**Détecte :**  
+Un mot problématique.
+
+**Exceptions :**

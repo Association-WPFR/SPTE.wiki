@@ -18,9 +18,9 @@ SPTE gère la casse des lettres, il n’est donc pas nécessaire de préciser l�
 
 
 ## La page des issues
-La page des issues sur laquelle vous pouvez :  
+La page des issues est celle sur laquelle vous pouvez :  
 * voir si une issue a déjà été créée
-* voir les prochaines corrections ou évolutions
+* voir les prochaines corrections ou évolutions qui sont prévues
 * créer une issue
 
 

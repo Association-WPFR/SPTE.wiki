@@ -1,5 +1,6 @@
 **SPTE**
 
-Structure
+**Code**
 
 * [Structure des fichiers](Structure-des-fichiers)
+

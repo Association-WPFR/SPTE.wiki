@@ -1,6 +1,6 @@
-### [rgxBadWords](rgxBadWords)
+[rgxBadWords](rgxBadWords)
 
-### [rgxSingleQuotes](rgxSingleQuotes)
+[rgxSingleQuotes](rgxSingleQuotes)
 
 ### [rgxSlash](rgxSlash)
 

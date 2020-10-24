@@ -1,12 +1,10 @@
-# Structure des fichiers principaux
-
-SPTE est actuellement composé de 5 fichiers JavaScript :
+Le code d’SPTE est actuellement composé de 5 fichiers JavaScript :
 
 ## spte.js
 Fichier principal comprenant les fonctions de traitement.
 
 ## helpers.js
-Fonctions helpers.
+Fonctions helpers utilisées fréquemment.
 
 ## styles.js
 Styles utilisés par SPTE.

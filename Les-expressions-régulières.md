@@ -1,37 +1,45 @@
+Les expressions régulières utilisées sont situées dans le fichier [regex.js](https://github.com/webaxones/spte/blob/master/regex.js)
+
+Elles traitent les données en provenance de la constante `data` déclarée dans le fichier [data.js](https://github.com/webaxones/spte/blob/master/data.js)
+
+Juste avant d’être traitées, les données sont échappées par la fonction `escapeRegExp` : 
+
+`
+function escapeRegExp(data) {  
+    return data.replace(/[-[\]{}()*+?.,\\^$|#\s]/gm, '\\$&');  
+}
+`
+
 [rgxBadWords](rgxBadWords)
 
 [rgxSingleQuotes](rgxSingleQuotes)
 
-### [rgxSlash](rgxSlash)
+[rgxSlash](rgxSlash)
 
-### [rgxOpenHook](rgxOpenHook)
+[rgxOpenHook](rgxOpenHook)
 
-### [rgxOpenParenthesis](rgxOpenParenthesis)
+[rgxOpenParenthesis](rgxOpenParenthesis)
 
-### [rgxOpenBrace](rgxOpenBrace)
+[rgxOpenBrace](rgxOpenBrace)
 
-### [rgxSpaceAfter](rgxSpaceAfter)
+[rgxSpaceAfter](rgxSpaceAfter)
 
-### [rgxPeriod](rgxPeriod)
+[rgxPeriod](rgxPeriod)
 
-### [rgxComma](rgxComma)
+[rgxComma](rgxComma)
 
-### [rgxCloseHook](rgxCloseHook)
+[rgxCloseHook](rgxCloseHook)
 
-### [rgxCloseParenthesis](rgxCloseParenthesis)
+[rgxCloseParenthesis](rgxCloseParenthesis)
 
-### [rgxCloseBrace](rgxCloseBrace)
+[rgxCloseBrace](rgxCloseBrace)
 
-### [rgxExclamationPoint](rgxExclamationPoint)
+[rgxExclamationPoint](rgxExclamationPoint)
 
-### [rgxQuestionMark](rgxQuestionMark)
+[rgxQuestionMark](rgxQuestionMark)
 
-### [rgxSemiColon](rgxSemiColon)
+[rgxSemiColon](rgxSemiColon)
 
-### [rgxClosingFrQuote](rgxClosingFrQuote)
+[rgxClosingFrQuote](rgxClosingFrQuote)
 
-### [rgxOpenFrQuote](rgxOpenFrQuote)
-
-
-
-
+[rgxOpenFrQuote](rgxOpenFrQuote)

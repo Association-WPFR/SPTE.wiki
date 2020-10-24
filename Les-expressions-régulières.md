@@ -11,14 +11,16 @@ function escapeRegExp(data) {
 ```
 
 [rgxBadWords](rgxBadWords)  
-Surligne les mots déconseillés ou mal orthographiés.
+Détecte les mots déconseillés ou mal orthographiés.
 
 [rgxSingleQuotes](rgxSingleQuotes)  
-Surligne les apostrophes droites.
+Détecte les apostrophes droites `'`
 
 [rgxSlash](rgxSlash)
+Détecte la barre oblique (slash ou divisé) `/`
 
 [rgxOpenHook](rgxOpenHook)
+Détecte le crochet ouvrant `[`
 
 [rgxOpenParenthesis](rgxOpenParenthesis)
 

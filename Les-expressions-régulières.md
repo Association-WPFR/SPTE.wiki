@@ -10,9 +10,11 @@ function escapeRegExp(data) {
 }
 ```
 
-[rgxBadWords](rgxBadWords)
+[rgxBadWords](rgxBadWords)  
+Surligne les mots déconseillés ou mal orthographiés.
 
-[rgxSingleQuotes](rgxSingleQuotes)
+[rgxSingleQuotes](rgxSingleQuotes)  
+Surligne les apostrophes droites.
 
 [rgxSlash](rgxSlash)
 

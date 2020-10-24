@@ -6,7 +6,9 @@ Juste avant d’être traitées, les données sont échappées par la fonction `
 
 `
 function escapeRegExp(data) {  
+
     return data.replace(/[-[\]{}()*+?.,\\^$|#\s]/gm, '\\$&');  
+
 }
 `
 

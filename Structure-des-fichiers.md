@@ -20,8 +20,8 @@ Les fichiers sont déclarés dans la clé `content_scripts` du [manifest.json](h
 Les fichiers sont injectés dans la page dans l’ordre indiqué dans la clé `content_scripts` ce qui permet à un script d’accéder aux variables et fonctions déclarées dans le script précédent :
 
 `
-"content_scripts": [{
-    "js": ["data.js", "regex.js", "styles.js", "helpers.js", "spte.js"]
+"content_scripts": [{  
+    "js": ["data.js", "regex.js", "styles.js", "helpers.js", "spte.js"]  
 }]
 `
  

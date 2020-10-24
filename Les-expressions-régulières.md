@@ -4,13 +4,11 @@ Elles traitent les données en provenance de la constante `data` déclarée dans
 
 Juste avant d’être traitées, les données sont échappées par la fonction `escapeRegExp` : 
 
-`
+```javascript
 function escapeRegExp(data) {  
-
     return data.replace(/[-[\]{}()*+?.,\\^$|#\s]/gm, '\\$&');  
-
 }
-`
+```
 
 [rgxBadWords](rgxBadWords)
 

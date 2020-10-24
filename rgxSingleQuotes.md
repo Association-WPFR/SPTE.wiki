@@ -18,4 +18,6 @@ Une apostrophe droite.
     **Ex :** `href='page2.html'`    
 * si elle est précédée par le signe `%` suivi d’une lettre  
     **Ex :** `%s'`  
+* si elle est suivie par le signe `%`
+    **Ex :** `'%s`  
     

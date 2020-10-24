@@ -13,6 +13,6 @@ Exceptions :
 * si elle est précédée par `href=`  
     **Ex :** `href='page`  
 * si elle est précédée par `href='` éventuellement suivi de lettres ou de chiffres ou d’un point  
-    **Ex :** `href='page.html'`    
+    **Ex :** `href='page2.html'`    
 
 , ou précédée par le signe `%` éventuellement suivi d’une lettre

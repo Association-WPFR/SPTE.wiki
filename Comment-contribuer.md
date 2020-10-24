@@ -12,6 +12,11 @@ Nommé data.js, il contient 3 types d’informations :
 * chaque caractère spécial analysé par SPTE
 * un tableau nommé `fileExtensions` qui contient les extensions de fichiers pour lesquelles SPTE ne doit pas surligner le point lorsqu’il est accolé
 
+C’est dans ce fichier que vous pouvez vérifier si un mot mal écrit ou déconseillé que vous avez trouvé dans une traduction est connu d’SPTE.  
+SPTE gère la casse des lettres, il n’est donc pas nécessaire de préciser l’orthographe en minuscule et en majuscule. Par contre il faut lui préciser le singulier et le pluriel : `email` et `emails` sont pour lui 2 mots différents.
+
+
+
 ## La page des issues
 La page des issues sur laquelle vous pouvez :  
 * voir si une issue a déjà été créée

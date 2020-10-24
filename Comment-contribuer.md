@@ -27,11 +27,11 @@ La page des issues est celle sur laquelle vous pouvez :
 
 
 ## Comment créer une issue
-En cliquant sur le bouton vert `New Issue`.
-En écrivant en français.
-Essayez de mettre un titre explicite afin que l’on puisse retrouver l’issue facilement.
-Essayez surtout de mettre un exemple dans le corps du message afin qu’il soit simple à reproduire.
-Si vous avez l’URL d’une traduction avec une erreur, indiquez-là. Si l’erreur a déjà été corrigée, reproduisez dans le message le texte qui posait problème.
+En cliquant sur le bouton vert `New Issue`.  
+En écrivant en français.  
+Essayez de mettre un titre explicite afin que l’on puisse retrouver l’issue facilement.  
+Essayez surtout de mettre un exemple dans le corps du message afin qu’il soit simple à reproduire.  
+Si vous avez l’URL d’une traduction avec une erreur, indiquez-là. Si l’erreur a déjà été corrigée, reproduisez dans le message le texte qui posait problème.  
 Il peut s’agit d’un mot à ajouter à la liste des badWords, d’un caractère qu’SPTE n’analyse pas correctement, bref, plus vous laisserez de détails mieux ce sera.
 
 

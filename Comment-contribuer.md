@@ -7,7 +7,7 @@ Si vous n’êtes pas développeur, 2 pages vous seront utiles sur ce dépôt 
 * [La page des issues](https://github.com/webaxones/spte/issues)
 
 ## Le fichier des données
-Appelé data.js, il contient 3 types d’informations :  
+Nommé data.js, il contient 3 types d’informations :  
 * un tableau nommé `badWord` qui contient les mots déconseillés ou mal écrits
 * chaque caractère spécial analysé par SPTE
 * un tableau nommé `fileExtensions` qui contient les extensions de fichiers pour lesquelles SPTE ne doit pas surligner le point lorsqu’il est accolé

@@ -1,4 +1,4 @@
-Le code d’SPTE est actuellement composé de 5 fichiers JavaScript :
+Le code d’SPTE est actuellement composé de 5 fichiers JavaScript :
 
 ## spte.js
 Fichier principal comprenant les fonctions de traitement.

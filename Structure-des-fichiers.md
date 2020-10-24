@@ -4,7 +4,7 @@ Le code d’SPTE est actuellement composé de 5 fichiers JavaScript :
 Fichier principal comprenant les fonctions de traitement.
 
 ## [helpers.js](https://github.com/webaxones/spte/blob/master/helpers.js)
-Fonctions helpers utilisées fréquemment.
+Helpers : fonctions utilisées fréquemment.
 
 ## [styles.js](https://github.com/webaxones/spte/blob/master/styles.js)
 Styles utilisés par SPTE.

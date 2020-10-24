@@ -1,5 +1,7 @@
 **SPTE**
 
+**Code**
+
 **Contribuer**
 
 * [Sur quoi contribuer](Sur-quoi-contribuer)
@@ -8,5 +10,8 @@
 **Code**
 
 * [Structure des fichiers](Structure-des-fichiers)
-* [Manifest](Manifest)
+* [Le Manifest](Manifest)
+* [Les Expressions régulières](Les-regex)
+
+
 

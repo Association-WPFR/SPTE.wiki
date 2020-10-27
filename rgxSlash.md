@@ -18,6 +18,7 @@ mais non suivie par :
     **Ex :** ` //`
     * `&gt;` pour une balise auto-fermante  
     **Ex :** `&lt;br /&gt;` qui à l’affichage donne `<br />`  
+  
 
 * Ou une barre oblique `/` non précédée par une autre barre oblique  
 mais suivie par une espace sécable ou insécable  

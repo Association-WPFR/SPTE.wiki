@@ -12,7 +12,14 @@ Regex générée :
 Une espace avant, pas d’espace après.
 
 **Détecte :**  
-* Un crochet ouvrant `[` précédée par une espace sécable ou insécable  
+Un crochet ouvrant `[` qui n’est pas précédé par une espace   
+
+**Exceptions :**
+* si il est précédé par un autre crochet ouvrant  
+    **Ex :** `[[valeur`  
+* si il débute la chaîne
+ 
+  
       
   
 ***

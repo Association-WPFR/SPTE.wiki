@@ -1,1 +1,2 @@
-<p style="text-align:center;">[rgxSingleQuotes >](./rgxSingleQuotes)</p>
+<p style="text-align:center;"><a href="./rgxSingleQuotes">rgxSingleQuotes ></a></p>
+[rgxSingleQuotes >](./rgxSingleQuotes)

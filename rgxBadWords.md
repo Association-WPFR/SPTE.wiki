@@ -12,7 +12,7 @@ Les traducteurs doivent suivre les indications du [glossaire officiel](https://t
 **Détecte :**  
 Un mot ne respectant pas la règle.
 
-**Exceptions :**
+**Exceptions :**  
 Les boundaries ne peuvent pas être utilisées dans ce cas.  
 
 .  

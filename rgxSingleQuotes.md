@@ -23,4 +23,4 @@ Une apostrophe droite.
     
 
 ***
-<p align="left"><a href="./rgxBadWords"><< rgxBadWords</a></p><p align="right"><a href="./rgxSlash">rgxSlash >></a></p>
+<p align="left"><a href="./rgxBadWords">\<\< rgxBadWords</a></p><p align="right"><a href="./rgxSlash">rgxSlash >></a></p>

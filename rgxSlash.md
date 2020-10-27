@@ -12,14 +12,14 @@ Regex générée :
 Pas d’espace avant ni après.
 
 **Détecte :**  
-Une barre oblique `/` précédée par une espace sécable ou insécable  
+* Une barre oblique `/` précédée par une espace sécable ou insécable  
 mais non suivie par :  
-* une barre oblique  
+    * une barre oblique  
     **Ex :** ` //`
-* `&gt;` pour une balise auto-fermante  
+    * `&gt;` pour une balise auto-fermante  
     **Ex :** `&lt;br /&gt;` qui à l’affichage donne `<br />`  
 
-Ou une barre oblique `/` non précédée une autre barre oblique  
+* Ou une barre oblique `/` non précédée une autre barre oblique  
 mais suivie par une espace sécable ou insécable  
     **Ex :** ` / ` ou `https:/ `
   

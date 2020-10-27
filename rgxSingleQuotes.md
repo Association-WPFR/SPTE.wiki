@@ -6,7 +6,7 @@ Regex générée :
 /(?<!href\=|href\='[a-z0-9.]*?|%[a-z])'(?!%)/gm
 ```
 **Règle typographique :**  
-Les traducteurs doivent utiliser l’apostrophe typographique (ou courbe) `’` et non l’apostrophe droite `'`.
+Les traducteurs doivent utiliser l’apostrophe typographique (courbe) `’` et non l’apostrophe droite `'`.
 
 **Détecte :**  
 Une apostrophe droite.

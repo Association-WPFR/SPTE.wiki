@@ -23,7 +23,7 @@ Une espace avant, pas d’espace après.
     **Ex :** cas du second crochet dans `[[valeur`  
     * si il débute la chaîne
  
-* Un crochet ouvrant qui est suivi par une espace sécable ou insécable
+* Ou un crochet ouvrant qui est suivi par une espace sécable ou insécable
       
   
 ***

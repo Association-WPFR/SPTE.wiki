@@ -18,5 +18,5 @@ Un mot ne respectant pas la règle.
 
 
 ***
-# RTL test
+<p dir='rtl' align='right'>test</p>
 <a style="float:right" href="./rgxSingleQuotes">rgxSingleQuotes ></a>

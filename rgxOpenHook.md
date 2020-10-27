@@ -9,9 +9,11 @@ const rgxOpenHook = new RegExp(`(?<! |\\${data.openHook}|^)\\${data.openHook}(?!
 **Regex générée :**  
 ```
 /(?<! |\[|^)\[(?!\[)|\[(?=[ | ])/gim
-```
+```  
+
 **Règle typographique :**  
 Une espace avant, pas d’espace après.
+  
 
 **Détecte :**  
 * Un crochet ouvrant `[` qui n’est pas précédé par une espace et qui n’est pas suivi par un autre crochet ouvrant

@@ -9,7 +9,7 @@ Regex générée :
 Les traducteurs doivent utiliser l’apostrophe typographique (courbe) `’` et non l’apostrophe droite `'`.
 
 **Détecte :**  
-Une apostrophe droite.
+Une apostrophe droite `'`
 
 **Exceptions :**
 * si elle est précédée par `href=`  

@@ -1,4 +1,5 @@
 ## Crochet Ouvrant `[`
+  
 
 ```javascript
 const rgxOpenHook = new RegExp(`(?<! |\\${data.openHook}|^)\\${data.openHook}(?!\\${data.openHook})|\\${data.openHook}(?=[ | ])`, 'gmi');

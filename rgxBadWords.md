@@ -14,7 +14,7 @@ Un mot ne respectant pas la règle.
 
 **Exceptions :**
 
-
+.
 
 
 ***

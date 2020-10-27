@@ -6,5 +6,5 @@ const rgxSlash = new RegExp(`(?<= | )\\${data.slash}(?!\\${data.slash}|\\&gt\\;
       
   
 ***
-<p align="center"><a href="./rgxSingleQuotes"><< rgxSingleQuotes</a>     |     <a href="./rgxOpenHook">rgxOpenHook >></a></p>  
+<p align="center"><a href="./rgxSingleQuotes"><< rgxSingleQuotes</a>    |    <a href="./rgxOpenHook">rgxOpenHook >></a></p>  
 

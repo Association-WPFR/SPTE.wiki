@@ -16,7 +16,7 @@ Une barre oblique `/` précédée par une espace sécable ou insécable
 mais non suivie par :  
 * une barre oblique  
     **Ex :** ` //`
-* `&gt;`  
+* `&gt;` pour une balise auto-fermante  
     **Ex :** `&lt;br /&gt;` qui à l’affichage donne `<br />`  
 
 Ou une barre oblique `/` non précédée une autre barre oblique  

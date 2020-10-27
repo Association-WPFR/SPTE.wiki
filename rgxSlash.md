@@ -13,6 +13,7 @@ Pas d’espace avant ni après.
 
 **Détecte :**  
 * Une barre oblique `/` précédée par une espace sécable ou insécable  
+
 **Exceptions :**
     * si elle est précédée par une barre oblique  
     **Ex :** ` //`

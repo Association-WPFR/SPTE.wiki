@@ -1,1 +1,1 @@
-<a style="float:right" href="./rgxSingleQuotes">rgxSingleQuotes ></a>
+<a style="text-align:center" href="./rgxSingleQuotes">rgxSingleQuotes ></a>

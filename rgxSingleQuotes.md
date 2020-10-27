@@ -21,3 +21,7 @@ Une apostrophe droite.
 * si elle est suivie par le signe `%`  
     **Ex :** `'%s`  
     
+
+***
+<p align='left'><a href="./rgxBadWords"><< rgxBadWords</a></p>
+<p align='right'><a href="./rgxSlash">rgxSlash >></a></p>

@@ -14,9 +14,9 @@ Pas d’espace avant ni après.
 **Détecte :**  
 * Une barre oblique `/` précédée par une espace sécable ou insécable  
 **Exceptions :**
-    * si elle est précédée par une barre oblique  
-    **Ex :** ` //`
-    * si elle est précédée par `&gt;` pour les balises auto-fermantes  
+    * si elle est suivie par une barre oblique  
+    **Ex :** ` //`
+    * si elle est suivie par `&gt;` pour les balises auto-fermantes  
     **Ex :** `&lt;br /&gt;` (qui à l’affichage donne `<br />`)  
   
  

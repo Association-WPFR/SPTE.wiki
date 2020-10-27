@@ -17,7 +17,7 @@ mais non suivie par :
 * une barre oblique  
     **Ex :** ` //`
 * `&gt;`  
-    **Ex :** ` /&gt;`  
+    **Ex :** `&lt;br /&gt;` qui à l’affichage donne `<br />`  
 
 Ou une barre oblique `/` non précédée une autre barre oblique  
 mais suivie par une espace sécable ou insécable  

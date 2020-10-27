@@ -7,10 +7,12 @@ Regex générée (limitée à 2 mots pour l’exemple) :
 /(?<=[\s,.:;"']|^)email(?=[\s,.:;"']|$)|(?<=[\s,.:;"']|^)emails(?=[\s,.:;"']|$)/gim
 ```
 **Règle typographique :**  
-Les traducteurs doivent suivre les indications du [glossaire officiel](https://translate.wordpress.org/locale/fr/default/glossary/) et bien évidemment respecter la langue française.
+Les traducteurs doivent suivre les indications du [glossaire officiel](https://translate.wordpress.org/locale/fr/default/glossary/) et respecter la langue française.
 
 **Détecte :**  
-Un mot de la liste badWords (ne respectant donc pas la règle typographique) qui est précédé par :  
+(Les boundaries ne peuvent pas être utilisées dans ce cas)  
+
+Un mot de la liste badWords (ne respectant pas la règle typographique) qui est précédé et suivi par :  
 * un espace sécable ou insécable
 * une virgule `,`
 * un point `.`
@@ -19,12 +21,10 @@ Un mot de la liste badWords (ne respectant donc pas la règle typographique) qui
 * un guillemet double `"`
 * une apostrophe droite `'`
 
-
 **Exceptions :**  
-Les boundaries ne peuvent pas être utilisées dans ce cas.  
+* si le mot débute la chaîne (il n’est donc précédé de rien)
+* si le mot termine la chaîne (il n’est donc suivi de rien)
 
-.  
-.  
 
 
 ***

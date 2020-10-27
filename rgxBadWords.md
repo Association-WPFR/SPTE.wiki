@@ -13,3 +13,9 @@ Les traducteurs doivent suivre les indications du [glossaire officiel](https://t
 Un mot ne respectant pas la règle.
 
 **Exceptions :**
+
+
+
+
+***
+<a style="text-align:right" href="./rgxSingleQuotes">rgxSingleQuotes ></a>

@@ -12,9 +12,16 @@ Regex générée :
 Pas d’espace avant ni après.
 
 **Détecte :**  
-Une barre oblique `/`  
-
-
+Une barre oblique `/` précédée par une espace sécable ou insécable  
+mais non suivie par :  
+* une barre oblique  
+    **Ex :** ` //`
+* `&gt;`  
+    **Ex :** ` /&gt;`  
+Ou une barre oblique `/` non précédée une autre barre oblique  
+mais suivie par :  
+* une espace sécable ou insécable  
+    **Ex :** ` / `
   
 ***
 <p align="center"><a href="./rgxSingleQuotes"><< rgxSingleQuotes</a>     |     <a href="./rgxOpenHook">rgxOpenHook >></a></p>  

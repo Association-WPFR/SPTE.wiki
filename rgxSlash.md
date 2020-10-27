@@ -16,7 +16,7 @@ Pas d’espace avant ni après.
 mais non suivie par :
     * une barre oblique  
     **Ex :** ` //`
-    * `&gt;` pour une balise auto-fermante  
+    * `&gt;` pour les balises auto-fermantes  
     **Ex :** `&lt;br /&gt;` (qui à l’affichage donne `<br />`)  
   
 

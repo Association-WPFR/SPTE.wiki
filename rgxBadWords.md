@@ -13,6 +13,7 @@ Les traducteurs doivent suivre les indications du [glossaire officiel](https://t
 Un mot ne respectant pas la règle.
 
 **Exceptions :**
+Les boundaries ne peuvent pas être utilisées dans ce cas.  
 
 .  
 .  

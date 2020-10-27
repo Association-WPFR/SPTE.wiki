@@ -21,7 +21,7 @@ mais non suivie par :
 
 Ou une barre oblique `/` non précédée une autre barre oblique  
 mais suivie par une espace sécable ou insécable  
-    **Ex :** ` / `
+    **Ex :** ` / ` `https:/ `
   
 ***
 <p align="center"><a href="./rgxSingleQuotes"><< rgxSingleQuotes</a>     |     <a href="./rgxOpenHook">rgxOpenHook >></a></p>  

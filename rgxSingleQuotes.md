@@ -20,7 +20,7 @@ Une apostrophe droite.
     **Ex :** `%s'`  
 * si elle est suivie par le signe `%`  
     **Ex :** `'%s`  
-    
-
+      
+  
 ***
-<a href="./rgxBadWords"><< rgxBadWords</a><p style="float:right" align="right"><a href="./rgxSlash">rgxSlash >></a></p>
+<a href="./rgxBadWords"><< rgxBadWords</a>  <p style="float:right" align="right"><a href="./rgxSlash">rgxSlash >></a></p>

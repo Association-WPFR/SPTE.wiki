@@ -16,7 +16,7 @@ Une espace avant, pas d’espace après.
 
     **Exceptions :**
     * si il est précédé par un autre crochet ouvrant  
-    **Ex** : second crochet dans `[[valeur`  
+    **Ex :** second crochet dans `[[valeur`  
     * si il débute la chaîne
  
 * Un crochet ouvrant qui est suivi par une espace sécable ou insécable

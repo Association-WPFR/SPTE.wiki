@@ -23,7 +23,4 @@ Une apostrophe droite.
       
   
 ***
-<a style="float:left" href="./rgxBadWords"><< rgxBadWords</a>  <p style="float:left" align="right"><a href="./rgxSlash">rgxSlash >></a></p>  
-
-<a href="./rgxBadWords"><< rgxBadWords</a>                                              <a href="./rgxSlash">rgxSlash >></a>  
-  
+<a href="./rgxBadWords"><< rgxBadWords</a>  <p align="right"><a href="./rgxSlash">rgxSlash >></a></p>  

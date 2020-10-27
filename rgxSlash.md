@@ -19,7 +19,7 @@ Pas d’espace avant ni après.
     * si elle est précédée par `&gt;` pour les balises auto-fermantes  
     **Ex :** `&lt;br /&gt;` (qui à l’affichage donne `<br />`)  
   
-
+ 
 * Ou une barre oblique `/` non précédée par une autre barre oblique  
 et suivie par une espace sécable ou insécable  
     **Ex :** ` / ` ou `https:/ `

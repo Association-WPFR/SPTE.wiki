@@ -13,15 +13,15 @@ Pas d’espace avant ni après.
 
 **Détecte :**  
 * Une barre oblique `/` précédée par une espace sécable ou insécable  
-mais non suivie par :
-    * une barre oblique  
+**Exceptions :**
+    * si elle est précédée par une barre oblique  
     **Ex :** ` //`
-    * `&gt;` pour les balises auto-fermantes  
+    * si elle est précédée par `&gt;` pour les balises auto-fermantes  
     **Ex :** `&lt;br /&gt;` (qui à l’affichage donne `<br />`)  
   
 
 * Ou une barre oblique `/` non précédée par une autre barre oblique  
-mais suivie par une espace sécable ou insécable  
+et suivie par une espace sécable ou insécable  
     **Ex :** ` / ` ou `https:/ `
   
 ***

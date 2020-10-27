@@ -1,1 +1,1 @@
-[rgxSingleQuotes >>](./rgxSingleQuotes)
+[rgxSingleQuotes >](./rgxSingleQuotes)

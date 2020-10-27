@@ -20,8 +20,7 @@ mais non suivie par :
     **Ex :** ` /&gt;`  
 
 Ou une barre oblique `/` non précédée une autre barre oblique  
-mais suivie par :  
-* une espace sécable ou insécable  
+mais suivie par une espace sécable ou insécable  
     **Ex :** ` / `
   
 ***

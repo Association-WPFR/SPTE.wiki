@@ -18,4 +18,4 @@ Un mot ne respectant pas la règle.
 
 
 ***
-<a style="text-align:right" href="./rgxSingleQuotes">rgxSingleQuotes ></a>
+<a style="float:right" href="./rgxSingleQuotes">rgxSingleQuotes ></a>

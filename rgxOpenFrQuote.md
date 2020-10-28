@@ -1,3 +1,5 @@
+### Guillemet français ouvrant `«`  
+  
 ```javascript
 const rgxOpenFrQuote = new RegExp(`(?<! |^)[${data.openFrQuote}]|[${data.openFrQuote}](?! |$)`, 'gmi');
 ```

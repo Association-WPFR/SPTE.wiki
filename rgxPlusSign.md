@@ -7,4 +7,4 @@ const rgxPlusSign = new RegExp(`(?<! |google|^)\\${data.plusSign}|\\${data.plus
 
   
 ***
-<p align="center"><a href="./rgxExclamationPoint"><< rgxExclamationPoint</a>     |     <a href="./rgxQuestionMark">rgxQuestionMark >></a></p> 
+<p align="center"><a href="./rgxExclamationPoint"><< rgxExclamationPoint</a>     |     <a href="./rgxQuestionMark">rgxQuestionMark >></a></p> 

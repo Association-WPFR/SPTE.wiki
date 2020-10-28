@@ -9,8 +9,26 @@ const rgxOpenParenthesis = new RegExp(`(?<![ ]|^)\\${data.openParenthesis}(?!\\%
 **Regex générée :**  
 ```
 /(?<![ ]|^)\((?!\%|\)|s\)|e\)|es\)|nt\)|vent\))|(?<!^)\((?=[ | ])/gim
-```  
+```   
 
+**Règle typographique :**  
+Une espace avant, pas d’espace après.
+  
+
+**Détecte :**  
+* Une parenthèse ouvrante `(` qui n’est pas précédée par une espace
+
+    **Exceptions :**
+    * si elle débute la chaîne
+    * si elle est suivie par un pourcentage `%`
+    **Ex :** `<span class="count">(%s`
+    * si elle est suivie par une parenthèse fermante `)`
+    **Ex :** `<code>get_flexible()`
+  
+ 
+* Ou une parenthèse ouvrante qui ne débute pas la chaîne et qui est suivie par une espace sécable ou insécable
+      
+  
       
   
 ***

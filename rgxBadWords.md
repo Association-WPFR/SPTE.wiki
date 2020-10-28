@@ -17,7 +17,7 @@ Les traducteurs doivent suivre les indications du [glossaire officiel](https://t
 
 **Détecte :**  
 
-Un mot de la liste badWords (ne respectant pas la règle typographique) qui est précédé et suivi par :  
+Un mot de la liste [badWord](https://github.com/webaxones/spte/blob/master/data.js#L2) (ne respectant pas la règle typographique) qui est précédé et suivi par :  
 * un espace sécable ou insécable
 * une virgule `,`
 * un point `.`

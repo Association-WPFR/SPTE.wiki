@@ -1,3 +1,5 @@
+### Signe plus `+`  
+  
 ```javascript
 const rgxPlusSign = new RegExp(`(?<! |google|^)\\${data.plusSign}|\\${data.plusSign}(?! |$)`, 'gmi');
 ```

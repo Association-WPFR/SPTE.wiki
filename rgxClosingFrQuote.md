@@ -1,3 +1,5 @@
+### Guillemet français fermant `»`  
+  
 ```javascript
 const rgxClosingFrQuote = new RegExp(`(?<! )${data.closingFrQuote}|${data.closingFrQuote}(?! |\\.|\\,|$)`, 'gmi');
 ```

@@ -1,3 +1,5 @@
+### Crochet fermant `]`  
+  
 ```javascript
 const rgxCloseHook = new RegExp(`(?<=[ | ])\\${data.closeHook}|(?<!\\${data.closeHook})\\${data.closeHook}(?=[a-z]|[0-9]| $| $)`, 'gmi');
 ```

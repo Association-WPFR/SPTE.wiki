@@ -1,3 +1,5 @@
+### Point d’exclamation `!`  
+  
 ```javascript
 const rgxExclamationPoint = new RegExp(`(?<! |^)\\${data.exclamationPoint}|\\${data.exclamationPoint}(?! |$)`, 'gmi');
 ```

@@ -1,7 +1,7 @@
 ### Trois points `…`  
 
 ```javascript
-const rgxOpenBrace = new RegExp(`(?<! |\\${data.openBrace}|^)\\${data.openBrace}(?!\\${data.openBrace})|\\${data.openBrace}(?=[ | ])`, 'gmi');
+const rgxEllipsis = new RegExp(`(?<=[ | ])[${data.ellipsis}]|[${data.ellipsis}](?=[a-z]|[0-9]| $| $)`, 'gmi');
 ```
 (Le caractère 130 est un espace insécable)
 

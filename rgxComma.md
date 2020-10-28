@@ -1,3 +1,5 @@
+### Virgule `,`  
+  
 ```javascript
 const rgxComma = new RegExp(`(?<=[ | ])\\${data.comma}|\\${data.comma}(?=[a-zÀ-ú]| $| $)`, 'gmi');
 ```

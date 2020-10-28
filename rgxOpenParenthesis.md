@@ -20,9 +20,15 @@ Une espace avant, pas d’espace après.
 
     **Exceptions :**
     * si elle débute la chaîne
-    * si elle est suivie par un pourcentage `%`
+    * si elle est suivie par un pourcentage `%`  
     **Ex :** `<span class="count">(%s`
-    * si elle est suivie par une parenthèse fermante `)`
+    * si elle est suivie par une parenthèse fermante `)`  
+    **Ex :** `<code>get_flexible()`  
+    * si elle est suivie par `s)`
+    **Ex :** `animé(s)`  
+    * si elle est suivie par `e)`
+    **Ex :** `validé(e)`  
+    * si elle est suivie par une parenthèse fermante `)`
     **Ex :** `<code>get_flexible()`
   
  

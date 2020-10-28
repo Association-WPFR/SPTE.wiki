@@ -19,7 +19,7 @@ Une apostrophe droite `'`
 * si elle est précédée par `href=`  
     **Ex :** `href='page`  
 * si elle est précédée par `href='` suivi de lettres ou de chiffres ou d’un point  
-    **Ex : ** `href='page2.html'` (la seconde apostrophe)    
+    **Ex : ** `href='page2.html'` (la seconde apostrophe)    
 * si elle est précédée par le signe `%` suivi d’une lettre  
     **Ex :** `%s'`  
 * si elle est suivie par le signe `%`  

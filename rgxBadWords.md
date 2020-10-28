@@ -9,12 +9,13 @@ const rgxBadWords = new RegExp(`(?<=[\\s,.:;"']|^)${data.badWord.map(escapeRegEx
 ```
 /(?<=[\s,.:;"']|^)email(?=[\s,.:;"']|$)|(?<=[\s,.:;"']|^)emails(?=[\s,.:;"']|$)/gim
 ```  
-
+(Les boundaries ne peuvent pas être utilisées dans ce cas à cause des exceptions)  
+  
+  
 **Règle typographique :**  
 Les traducteurs doivent suivre les indications du [glossaire officiel](https://translate.wordpress.org/locale/fr/default/glossary/) et respecter la langue française.
 
 **Détecte :**  
-(Les boundaries ne peuvent pas être utilisées dans ce cas)  
 
 Un mot de la liste badWords (ne respectant pas la règle typographique) qui est précédé et suivi par :  
 * un espace sécable ou insécable

@@ -1,4 +1,6 @@
 ```javascript
 const rgxPlusSign = new RegExp(`(?<! |google|^)\\${data.plusSign}|\\${data.plusSign}(?! |$)`, 'gmi');
 ```
-**Les caractère 37 est un espace insécable**
+(Les caractère 37 est un espace insécable)  
+
+

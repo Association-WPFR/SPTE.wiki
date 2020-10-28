@@ -4,3 +4,7 @@ const rgxPlusSign = new RegExp(`(?<! |google|^)\\${data.plusSign}|\\${data.plus
 (Les caractère 37 est un espace insécable)  
 
 
+
+  
+***
+<p align="center"><a href="./rgxExclamationPoint"><< rgxExclamationPoint</a>     |     <a href="./rgxQuestionMark">rgxQuestionMark >></a></p> 

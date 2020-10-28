@@ -8,4 +8,4 @@ const rgxOpenBrace = new RegExp(`(?<! |\\${data.openBrace}|^)\\${data.openBrace}
       
   
 ***
-<p align="center"><a href="./rgxOpenParenthesis"><< rgxOpenParenthesis</a>     |     <a href="./rgxSpaceAfter">rgxSpaceAfter >></a></p>  
+<p align="center"><a href="./rgxOpenParenthesis"><< rgxOpenParenthesis</a>     |     <a href="./rgxEllipsis">rgxEllipsis >></a></p>  

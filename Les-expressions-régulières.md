@@ -28,8 +28,8 @@ Détecte la parenthèse ouvrante `(`
 [rgxOpenBrace](rgxOpenBrace)  
 Détecte l’accolade ouvrante `{`
 
-[rgxSpaceAfter](rgxSpaceAfter)  
-sera modifiée
+[rgxEllipsis](rgxEllipsis)  
+Détecte les 3 points `…`
 
 [rgxPeriod](rgxPeriod)  
 Détecte le point `.`

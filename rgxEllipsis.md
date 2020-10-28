@@ -3,7 +3,7 @@
 ```javascript
 const rgxEllipsis = new RegExp(`(?<=[ | ])[${data.ellipsis}]|[${data.ellipsis}](?=[a-z]|[0-9]| $| $)`, 'gmi');
 ```
-(Le caractère 130 est un espace insécable)
+(Les caractères 40 et 98 sont des espaces insécables)
 
       
   

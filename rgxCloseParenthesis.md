@@ -1,3 +1,5 @@
+### Parenthèse fermante `)`  
+  
 ```javascript
 const rgxCloseParenthesis = new RegExp(`(?<= | |\\([a-d]|\\([f-r]|\\([t-z])\\${data.closeParenthesis}|(?<!\\%[a-z]|\\(s|\\(e|\\(es|\\(nt|\\(vent)\\${data.closeParenthesis}(?=[a-z]|[0-9]| )`, 'gmi');
 ```

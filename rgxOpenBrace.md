@@ -12,6 +12,21 @@ const rgxOpenBrace = new RegExp(`(?<! |\\${data.openBrace}|^)\\${data.openBrace}
 /(?<! |\{|^)\{(?!\{)|\{(?=[ | ])/gim
 ```  
 
+
+**Règle typographique :**  
+Une espace avant, pas d’espace après.
+  
+
+**Détecte :**  
+* Une accolade ouvrante `{` qui n’est pas précédée par une espace
+
+    **Exceptions :**
+    * si elle débute la chaîne  
+    * si elle est suivie par une autre accolade ouvrante      
+    **Ex :** `{{valeur`  
+  
+ 
+* Ou une accolade ouvrante qui est suivie par une espace sécable ou insécable
       
   
 ***

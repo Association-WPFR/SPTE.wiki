@@ -19,11 +19,11 @@ Pas d’espace avant, une espace après.
 **Détecte :**  
 * un crochet fermant `]` non précédé par une espace sécable ou insécable  
 
-* ou un crochet fermant suivi par des lettres ou des chiffres
+* ou un crochet fermant suivi par des lettres, des chiffres ou par une espace finale sécable ou insécable
 
     **Exceptions :**
     * s’il est précédé par un autre crochet fermant   
-    **Ex :** `[[valeur]]`  
+    **Ex :** `[[valeur]]texte`  
 
  
       

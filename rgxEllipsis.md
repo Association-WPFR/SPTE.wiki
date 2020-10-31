@@ -17,7 +17,7 @@ const rgxEllipsis = new RegExp(`(?<=[ | ])\\${data.ellipsis}|\\${data.ellipsis}
 Pas d’espace avant, une espace après.  
 
 **Détecte :**  
-* des points de suspension `…` non précédés par une espace sécable ou insécable  
+* des points de suspension `…` précédés par une espace sécable ou insécable  
 * ou des points de suspension `…` suivis par des lettres ou des chiffres ou une espace finale sécable ou insécable  
      
   

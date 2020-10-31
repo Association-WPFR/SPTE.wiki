@@ -26,7 +26,7 @@ Pas d’espace avant, une espace après.
 Il est ainsi possible de saisir des virgules précédées et suivies de chiffres      
 **Ex :** `Noto Serif:400,400i,700,700i`  
 **Ex :** `3,5 grammes`
-
+ 
       
   
   

@@ -1,9 +1,9 @@
 ### Point `.`  
 
 ```javascript
-const rgxPeriod = new RegExp(`(?<= | )\\${data.period}(?!${fileExtensions})|(?<![a-zÀ-ú0-9\\${data.period}]*?)\\${data.period}(?=[a-z])|\\${data.period}( $| $)`, 'gmi');
+const rgxPeriod = new RegExp(`(?<= | )\\${data.period}(?!${fileExtensions})|(?<![a-zÀ-ú0-9\\${data.period}]*?)\\${data.period}(?=[a-zÀ-ú0-9])|\\${data.period}( $| $)`, 'gmi');
 ```
-(Les caractères 37 et 154 sont des espaces insécables)
+(Les caractères 37 et 163 sont des espaces insécables)
   
   
       
@@ -24,13 +24,13 @@ Pas d’espace avant, une espace après.
     * si il est suivi par une extension listée dans [fileExtensions](https://github.com/webaxones/spte/blob/master/data.js#L90)   
     **Ex :** `.zip`  
 
-* ou un point suivi des chiffres ou des lettres 
+* ou un point suivi des chiffres ou des lettres
 
     **Exceptions :**
     * si il est précédé par des lettres, des chiffres ou des points (cas 1 mais sans les exceptions)    
     **Ex :** `https://sous.domaine.org`  
 
-     
+* ou un point suivi d’une espace finale sécable ou insécable     
    
   
 ***

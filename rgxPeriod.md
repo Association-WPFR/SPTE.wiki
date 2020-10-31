@@ -18,7 +18,7 @@ const rgxPeriod = new RegExp(`(?<= | )\\${data.period}(?!${fileExtensions})|(?<
 Pas d’espace avant, une espace après.  
 
 **Détecte :**  
-* un point `.` non précédé par une espace sécable ou insécable  
+* un point `.` précédé par une espace sécable ou insécable  
 
     **Exceptions :**
     * si il est suivi par une extension listée dans [fileExtensions](https://github.com/webaxones/spte/blob/master/data.js#L90)   

@@ -17,7 +17,7 @@ const rgxCloseHook = new RegExp(`(?<=[ | ])\\${data.closeHook}|(?<!\\${data.clo
 Pas d’espace avant, une espace après.  
 
 **Détecte :**  
-* un crochet fermant `]` non précédé par une espace sécable ou insécable  
+* un crochet fermant `]` précédé par une espace sécable ou insécable  
 
 * ou un crochet fermant suivi par des lettres, des chiffres ou par une espace finale sécable ou insécable
 

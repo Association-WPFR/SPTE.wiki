@@ -23,7 +23,7 @@ Pas d’espace avant, une espace après.
 
     **Exceptions :**
     * s’il est précédé par un autre crochet fermant   
-    **Ex :** `[[valeur]]texte`  (cas du deuxième crochet fermant)
+    **Ex :** `[[valeur]]texte`    (cas du deuxième crochet fermant)
 
         
 

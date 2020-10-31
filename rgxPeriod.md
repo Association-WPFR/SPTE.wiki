@@ -27,7 +27,7 @@ Pas d’espace avant, une espace après.
 * ou un point suivi des chiffres ou des lettres 
 
     **Exceptions :**
-    * si il est précédé par des lettres, des chiffres ou des points (cas 1 mais sans les exceptions) (exception pour les URLs)    
+    * si il est précédé par des lettres, des chiffres ou des points (cas 1 mais sans les exceptions)    
     **Ex :** `https://sous.domaine.org`  
 
      

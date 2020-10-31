@@ -25,8 +25,7 @@ Pas d’espace avant, une espace après.
     * s’il est précédé par un autre crochet fermant   
     **Ex :** `[[valeur]]texte`  
 
- 
-      
+        
 
 ***
 <p align="center"><a href="./rgxComma"><< rgxComma</a>     |     <a href="./rgxCloseParenthesis">rgxCloseParenthesis >></a></p>  

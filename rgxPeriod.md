@@ -31,7 +31,7 @@ Pas d’espace avant, une espace après.
     **Ex :** `https://sous.domaine.org`  
 
 * ou un point suivi d’une espace finale sécable ou insécable     
-   
+      
   
 ***
 <p align="center"><a href="./rgxEllipsis"><< rgxEllipsis</a>     |     <a href="./rgxComma">rgxComma >></a></p>  

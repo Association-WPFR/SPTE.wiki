@@ -19,7 +19,7 @@ const rgxComma = new RegExp(`(?<=[ | ])\\${data.comma}|\\${data.comma}(?=[a-zÀ
 Pas d’espace avant, une espace après.  
 
 **Détecte :**  
-* une virgule `,` non précédée par une espace sécable ou insécable  
+* une virgule `,` précédée par une espace sécable ou insécable  
 
 * ou une virgule suivi par des lettres ou une espace finale sécable ou insécable
 

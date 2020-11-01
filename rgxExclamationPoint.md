@@ -14,8 +14,7 @@ const rgxExclamationPoint = new RegExp(`(?<! |^)\\${data.exclamationPoint}|\\${
 Une espace insécable avant, une espace après.  
 
 **Détecte :**  
-* un point d’exclamation `!`   
-    * non précédé par une espace insécable  
+* un point d’exclamation `!` non précédé par une espace insécable  
     **Exceptions :**  
     * s’il débute la chaîne  
 * ou un point d’exclamation non suivi par une espace insécable  

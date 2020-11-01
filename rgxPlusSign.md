@@ -16,8 +16,8 @@ Une espace insécable avant, une espace après.
 **Détecte :**  
 * un signe plus `+` non précédé par une espace insécable  
     **Exceptions :**  
-    * s’il est précédé par la chaîne `google` 
-    **Ex :** `google+}`   
+    * s’il est précédé par la chaîne `google`   
+    **Ex :** `google+`    
     * s’il débute la chaîne  
 * ou un signe plus non suivi par une espace insécable  
     **Exceptions :**

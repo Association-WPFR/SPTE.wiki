@@ -22,8 +22,7 @@ Pas d’espace avant, une espace après.
     * précédée par une espace sécable ou insécable  
     * ou précédée par une parenthèse ouvrante suivie d’une lettre, exceptées les lettres `e` et `s`   
     **Ex :** `affiché(e)`  
-* ou une parenthèse fermante `)`   
-    * suivie par une lettre ou un chiffre ou une espace insécable  
+* ou une parenthèse fermante `)` suivie par une lettre ou un chiffre ou une espace insécable  
     **Exceptions :**
     * si elle est suivie par la lettre `s`  
     **Ex :** `animé(e)s`  

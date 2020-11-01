@@ -24,10 +24,7 @@ Pas d’espace avant, une espace après.
     * si elle est précédée par une autre accolade fermante  
     **Ex :** `{{valeur}}`  
   
-    
- 
-
-
+      
   
 ***
 <p align="center"><a href="./rgxCloseParenthesis"><< rgxCloseParenthesis</a>     |     <a href="./rgxExclamationPoint">rgxExclamationPoint >></a></p>  

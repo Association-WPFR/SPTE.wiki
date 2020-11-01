@@ -4,13 +4,11 @@
 const rgxExclamationPoint = new RegExp(`(?<! |^)\\${data.exclamationPoint}|\\${data.exclamationPoint}(?! |$)`, 'gmi');
 ```
 (Le caractère 45 est un espace insécable)  
-
       
 **Regex générée :**  
 ```
 /(?<! |^)\!|\!(?! |$)/gim
 ```  
-      
 
 **Règle typographique :**  
 Une espace insécable avant, une espace après.  

@@ -1,11 +1,31 @@
 ### Accolade fermante `}`  
   
 ```javascript
-const rgxCloseBrace = new RegExp(`(?<=[ | ])\\${data.closeBrace}|(?<!\\${data.closeBrace})\\${data.closeBrace}(?=[a-z]|[0-9]| $| $)`, 'gmi');
+const rgxCloseBrace = new RegExp(`(?<=[ | ])\\${data.closeBrace}|(?<!\\${data.closeBrace})\\${data.closeBrace}(?=[a-zÀ-ú0-9]| $| $)`, 'gmi');
 ```
 (Les caractères 42 et 129 sont des espaces insécables)  
 
+     
+      
+**Regex générée :**  
+```
+/(?<=[ | ])\}|(?<!\})\}(?=[a-zÀ-ú0-9]| $| $)/gim
+```  
 
+
+**Règle typographique :**  
+Pas d’espace avant, une espace après.  
+
+**Détecte :**  
+* une accolade fermante `}` précédée par une espace sécable ou insécable  
+* ou une accolade fermante `}`    
+    * suivie par une lettre, un chiffre ou une espace finale sécable ou insécable  
+    **Exceptions :**
+    * si elle est précédée par une autre accolade fermante  
+    **Ex :** `{{valeur}}`  
+  
+    
+ 
 
 
   

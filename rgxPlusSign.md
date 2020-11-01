@@ -23,8 +23,6 @@ Une espace insécable avant, une espace après.
     **Exceptions :**
     * s’il termine la chaîne    
 
-       
-
-  
+        
 ***
 <p align="center"><a href="./rgxExclamationPoint"><< rgxExclamationPoint</a>     |     <a href="./rgxQuestionMark">rgxQuestionMark >></a></p> 

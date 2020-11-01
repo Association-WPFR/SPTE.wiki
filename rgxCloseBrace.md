@@ -18,8 +18,7 @@ Pas d’espace avant, une espace après.
 
 **Détecte :**  
 * une accolade fermante `}` précédée par une espace sécable ou insécable  
-* ou une accolade fermante `}`    
-    * suivie par une lettre, un chiffre ou une espace finale sécable ou insécable  
+* ou une accolade fermante `}` suivie par une lettre, un chiffre ou une espace finale sécable ou insécable  
     **Exceptions :**
     * si elle est précédée par une autre accolade fermante  
     **Ex :** `{{valeur}}`  

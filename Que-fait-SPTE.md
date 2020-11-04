@@ -7,5 +7,7 @@ L’ensemble des règles sur lesquelles l’extension se base est disponible à 
 
 [Guide du traduction de WordPress en français](https://fr.wordpress.org/team/handbook/)
 
-Pour comprendre comment SPTE analyse chaque caractère listé dans le guide de traduction, consultez la page des [Expressions régulières](Les-expressions-régulières) : chaque caractère a une page dédiée détaillant, entre autre, la règle typographique, ce qu’SPTE détecte, et les exceptions programmées.
+Pour comprendre comment SPTE analyse chaque caractère listé dans le guide de traduction, consultez la page des [Expressions régulières](Les-expressions-régulières) :   
+Vous n’avez pas besoin d’être développeur pour comprendre ces pages : repérez le caractère qui vous intéresse et consultez sa page dédiée.
+Vous y trouverez la règle typographique, la manière dont SPTE détecte les erreurs, et les exceptions mises en place.
 

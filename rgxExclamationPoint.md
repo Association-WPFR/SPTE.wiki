@@ -17,7 +17,7 @@ Une espace insécable avant, une espace après.
 * un point d’exclamation `!` non précédé par une espace insécable  
     **Exceptions :**  
     * s’il débute la chaîne  
-* ou un point d’exclamation non suivi par une espace insécable  
+* ou un point d’exclamation non suivi par une espace  
     **Exceptions :**
     * s’il termine la chaîne    
 

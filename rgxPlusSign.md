@@ -19,7 +19,7 @@ Une espace insécable avant, une espace après.
     * s’il est précédé par la chaîne `google`   
     **Ex :** `google+`    
     * s’il débute la chaîne  
-* ou un signe plus non suivi par une espace insécable  
+* ou un signe plus non suivi par une espace  
     **Exceptions :**
     * s’il termine la chaîne    
 

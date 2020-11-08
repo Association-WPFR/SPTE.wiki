@@ -21,10 +21,11 @@ Une espace insécable avant, une espace après.
     **Ex :** `/?var`    
     * s’il est précédé par la chaîne `.php`   
     **Ex :** `index.php?var`        
-    * s’il est précédé par la chaîne `.php`   
-    **Ex :** `index.php?var`        
+    * s’il est précédé par une barre oblique suivie de lettres, de chiffres, de tirets, de dièses, de points, de soulignés   
+    **Ex :** `/page?name`        
+    * s’il débute la chaîne   
 
-* ou un point d’interrogation non suivi par une espace insécable  
+* ou un point d’interrogation non suivi par une espace  
     **Exceptions :**
     * s’il termine la chaîne    
 

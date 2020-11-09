@@ -24,7 +24,7 @@ Pas d’espace avant, une espace après.
     * si il est suivi par une extension listée dans [fileExtensions](https://github.com/webaxones/spte/blob/master/data.js#L90)   
     **Ex :** `.zip`  
 
-* ou un point suivi des chiffres ou des lettres
+* ou un point suivi de chiffres ou de lettres
 
     **Exceptions :**
     * si il est précédé par des lettres, des chiffres ou des points (cas 1 mais sans les exceptions)    

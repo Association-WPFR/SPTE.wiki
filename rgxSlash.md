@@ -1,14 +1,14 @@
 ### Barre oblique `/`  
 
 ```javascript
-const rgxSlash = new RegExp(`(?<= | )\\${data.slash}(?!\\${data.slash}|\\&gt\\;)|(?<!\\${data.slash})\\${data.slash}(?= | )`, 'gmi');
+const rgxSlash = new RegExp(`(?<= | )\\${data.slash}(?!\\${data.slash}|\\&gt\\;|\\}{2}|\\]{2})|(?<!\\${data.slash})\\${data.slash}(?= | )`, 'gmi'); 
 ```
-(Les caractères 36 et 122 sont des espaces insécables)
+(Les caractères 36 et 136 sont des espaces insécables)
 
       
 **Regex générée :**  
 ```
-/(?<= | )\/(?!\/|\&gt\;)|(?<!\/)\/(?= | )/gim
+/(?<= | )\/(?!\/|\&gt\;|\}{2}|\]{2})|(?<!\/)\/(?= | )/gim
 ```  
 
 **Règle typographique :**  
@@ -21,6 +21,10 @@ Pas d’espace avant ni après.
     **Ex :** ` // Commentaire...`
     * si elle est suivie par `&gt;` pour les balises auto-fermantes  
     **Ex :** `&lt;br /&gt;` (qui à l’affichage donne `<br />`)  
+    * si elle est suivie par `}}` pour les passages de paramètre  
+    **Ex :** `{{rule /}}`  
+    * si elle est suivie par `]]` pour les passages de paramètre  
+    **Ex :** `[[filter /]]`  
   
  
 * Ou une barre oblique `/` non précédée par une autre barre oblique et suivie par une espace sécable ou insécable  

@@ -30,17 +30,58 @@ Une espace insécable avant, une espace après.
     **Ex :** `4:00`        
     * s’ils sont précédés par 2 chiffres   
     **Ex :** `14:30`        
-###
-* ou un point d’interrogation non suivi par une espace  
+    
+* ou deux points non suivis par une espace  
     **Exceptions :**
-    * s’il est précédé par une barre oblique `/`   
-    **Ex :** `/?var`    
-    * s’il est précédé par la chaîne `.php`   
-    **Ex :** `index.php?var`        
-    * s’il est précédé par une barre oblique suivie de lettres, de chiffres, de tirets, de dièses, de points, de soulignés   
-    **Ex :** `/page?name`        
-    * s’il débute la chaîne   
-    * s’il termine la chaîne    
+    * s’ils sont suivis par 2 barres obliques `//`   
+    **Ex :** `https://`    
+    * s’ils sont suivis par 3 chiffres   
+    **Ex :** `Noto Serif:400`        
+    * s’ils sont suivis par un tiret suivi une parenthèse fermante suivie par une espace `-) `   
+    **Ex :** `:-) `        
+    * s’ils sont suivis par un tiret suivi une parenthèse fermante suivie par une espace insécable `-) `   
+    **Ex :** `:-) `        
+    * s’ils sont suivis par un tiret suivi une parenthèse fermante en fin de chaîne `-)`   
+    **Ex :** `:-)`        
+    * s’ils sont suivis par une parenthèse fermante suivie par une espace `) `   
+    **Ex :** `:) `        
+    * s’ils sont suivis par une parenthèse fermante suivie par une espace insécable `) `   
+    **Ex :** `:) `        
+    * s’ils sont suivis par une parenthèse fermante en fin de chaîne `)`   
+    **Ex :** `:)`        
+
+* ou deux points non suivis par une espace  
+    **Exceptions :**
+    * s’ils sont précédés par la chaîne `&lt;` (`<`) suivie de n’importe quels caractères exceptée une nouvelle ligne   
+    **Ex :** `&lt;code style="font-size:` (``<code style="font-size:``)    
+    * s’ils sont précédés par la chaîne `hh`   
+    **Ex :** `hh:mm`        
+    * s’ils sont précédés par la chaîne `mm`   
+    **Ex :** `mm:ss`        
+    * s’ils sont précédés par la chaîne `aaaa`   
+    **Ex :** `aaaa:mm`        
+    * s’ils sont précédés par 1 chiffre   
+    **Ex :** `4:00`        
+    * s’ils sont précédés par 2 chiffres   
+    **Ex :** `14:30`        
+    * s’ils sont suivis par 2 barres obliques `//`   
+    **Ex :** `https://`    
+    * s’ils sont suivis par 3 chiffres   
+    **Ex :** `Noto Serif:400`        
+    * s’ils sont suivis par un tiret suivi une parenthèse fermante suivie par une espace `-) `   
+    **Ex :** `:-) `        
+    * s’ils sont suivis par un tiret suivi une parenthèse fermante suivie par une espace insécable `-) `   
+    **Ex :** `:-) `        
+    * s’ils sont suivis par un tiret suivi une parenthèse fermante en fin de chaîne `-)`   
+    **Ex :** `:-)`        
+    * s’ils sont suivis par une parenthèse fermante suivie par une espace `) `   
+    **Ex :** `:) `        
+    * s’ils sont suivis par une parenthèse fermante suivie par une espace insécable `) `   
+    **Ex :** `:) `        
+    * s’ils sont suivis par une parenthèse fermante en fin de chaîne `)`   
+    **Ex :** `:)`        
+    * s’ils sont en fin de chaîne   
+
 
         
   

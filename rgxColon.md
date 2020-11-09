@@ -37,11 +37,11 @@ Une espace insécable avant, une espace après.
     **Ex :** `https://`    
     * s’ils sont suivis par 3 chiffres   
     **Ex :** `Noto Serif:400`        
-    * s’ils sont suivis par un tiret suivi une parenthèse fermante suivie par une espace `-) `   
+    * s’ils sont suivis par un tiret suivi par une parenthèse fermante suivie par une espace `-) `   
     **Ex :** `:-) `        
-    * s’ils sont suivis par un tiret suivi une parenthèse fermante suivie par une espace insécable `-) `   
+    * s’ils sont suivis par un tiret suivi par une parenthèse fermante suivie par une espace insécable `-) `   
     **Ex :** `:-) `        
-    * s’ils sont suivis par un tiret suivi une parenthèse fermante en fin de chaîne `-)`   
+    * s’ils sont suivis par un tiret suivi par une parenthèse fermante en fin de chaîne `-)`   
     **Ex :** `:-)`        
     * s’ils sont suivis par une parenthèse fermante suivie par une espace `) `   
     **Ex :** `:) `        
@@ -68,11 +68,11 @@ Une espace insécable avant, une espace après.
     **Ex :** `https://`    
     * s’ils sont suivis par 3 chiffres   
     **Ex :** `Noto Serif:400`        
-    * s’ils sont suivis par un tiret suivi une parenthèse fermante suivie par une espace `-) `   
+    * s’ils sont suivis par un tiret suivi par une parenthèse fermante suivie par une espace `-) `   
     **Ex :** `:-) `        
-    * s’ils sont suivis par un tiret suivi une parenthèse fermante suivie par une espace insécable `-) `   
+    * s’ils sont suivis par un tiret suivi par une parenthèse fermante suivie par une espace insécable `-) `   
     **Ex :** `:-) `        
-    * s’ils sont suivis par un tiret suivi une parenthèse fermante en fin de chaîne `-)`   
+    * s’ils sont suivis par un tiret suivi par une parenthèse fermante en fin de chaîne `-)`   
     **Ex :** `:-)`        
     * s’ils sont suivis par une parenthèse fermante suivie par une espace `) `   
     **Ex :** `:) `        

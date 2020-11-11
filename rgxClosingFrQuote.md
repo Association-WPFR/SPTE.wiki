@@ -33,6 +33,7 @@ Une espace insécable avant, une espace après.
     **Ex :** `mot » ;`         
     * s’il termine la chaîne    
 
+    
 
 ***
 <p align="center"><a href="./rgxSemiColon"><< rgxSemiColon</a>     |     <a href="./rgxOpenFrQuote">rgxOpenFrQuote >></a></p> 

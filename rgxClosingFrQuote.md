@@ -20,17 +20,17 @@ Une espace insécable avant, une espace après.
 * ou un guillemet fermant non suivi par une espace  
     **Exceptions :**
     * s’il est suivi par un point `.`    
-    **Ex :** `mot ».`    
+    **Ex :** `phrase ».`    
     * s’il est suivi par une virgule `,`    
-    **Ex :** `mot »,`    
+    **Ex :** `phrase »,`    
     * s’il est suivi par une espace insécable suivie par un point d’interrogation `?`    
-    **Ex :** `mot » ?`         
+    **Ex :** `phrase » ?`         
     * s’il est suivi par une espace insécable suivie par un point d’exclamation `!`    
-    **Ex :** `mot » !`         
+    **Ex :** `phrase » !`         
     * s’il est suivi par une espace insécable suivie par deux points `:`    
-    **Ex :** `mot » :`         
+    **Ex :** `phrase » :`         
     * s’il est suivi par une espace insécable suivie par un point virgule `;`    
-    **Ex :** `mot » ;`         
+    **Ex :** `phrase » ;`         
 
 
 ***

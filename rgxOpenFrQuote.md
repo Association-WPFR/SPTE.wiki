@@ -23,6 +23,7 @@ Une espace avant, une espace insécable après.
     **Exceptions :**
     * s’il termine la chaîne    
     
+    
 
   
 ***

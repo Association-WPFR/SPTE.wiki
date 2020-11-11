@@ -31,6 +31,7 @@ Une espace insécable avant, une espace après.
     **Ex :** `mot » :`         
     * s’il est suivi par une espace insécable suivie par un point virgule `;`    
     **Ex :** `mot » ;`         
+    * s’il termine la chaîne    
 
 
 ***

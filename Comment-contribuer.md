@@ -34,4 +34,11 @@ Essayez surtout de mettre un exemple dans le corps du message afin qu’il soit 
 Si vous avez l’URL d’une traduction avec une erreur, indiquez-là. Si l’erreur a déjà été corrigée, reproduisez dans le message le texte qui posait problème.  
 Il peut s’agit d’un mot à ajouter à la liste des badWords, d’un caractère qu’SPTE n’analyse pas correctement, bref, plus vous laisserez de détails mieux ce sera.
 
+## Contribuer en tant que développeur
+Firefox et Chrome offrent tous les 2 la possibilité de tester une extension en local, mais je vais décrire la méthode de Chrome car je lui trouve un avantage : il n’est pas nécessaire de rezipper l’archive entre chaque modification de code contrairement à Firefox.
 
+Effectuez le processus de fork habituel pour la contribution à un projet github.
+Lorsque vous aurez ainsi récupéré le code en local, lancez le navigateur Chrome et si vous utilisez SPTE dessus, désinstallez-le durant le temps de la contribution.
+Utilisez le menu "Gérez les extensions" ou "Plus d’outils" > "Extensions" ou encore tapez l’adresse `chrome://extensions/`.
+Puis cliquez sur le bouton "Charger l’extension non empaquetée" : sélectionnez alors le dossier racine où se trouve le code d’SPTE et ça y est, vous pouvez tester SPTE en local et tester des modifications de code. 
+Chaque fois que vous modifierez le code en local, pensez juste à revenir sur cet écran des extensions pour cliquer sur la petite icône de rafraichissement symbolisée par une flèche tournante. Elle rafraichit l’extension chargée dans le navigateur, ensuite il faut rafraichir la page de traduction sur laquelle vous tester l’extension.

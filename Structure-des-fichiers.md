@@ -7,7 +7,7 @@ Fichier principal comprenant les fonctions de traitement.
 Helpers : fonctions utilisées fréquemment.
 
 ## [styles.js](https://github.com/webaxones/spte/blob/master/styles.js)
-Styles utilisés par SPTE.
+Styles globaux utilisés par SPTE.
 
 ## [regex.js](https://github.com/webaxones/spte/blob/master/regex.js)
 Expressions régulières.

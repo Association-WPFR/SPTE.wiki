@@ -37,7 +37,7 @@ Il peut s’agit d’un mot à ajouter à la liste des badWords, d’un caractè
 ## Contribuer en tant que développeur
 Firefox et Chrome offrent tous les 2 la possibilité de tester une extension en local, mais je vais décrire la méthode de Chrome car je lui trouve un avantage : il n’est pas nécessaire de rezipper l’archive entre chaque modification de code contrairement à Firefox.
 
-Effectuez le processus de fork habituel pour la contribution à un projet github.
+Effectuez le processus de fork habituel pour la contribution à un projet GitHub.
 Lorsque vous aurez ainsi récupéré le code en local, lancez le navigateur Chrome et si vous utilisez SPTE dessus, désinstallez-le durant le temps de la contribution.
 
 Utilisez le menu "Gérez les extensions" ou "Plus d’outils" > "Extensions" ou encore tapez l’adresse `chrome://extensions/`.

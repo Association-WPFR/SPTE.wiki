@@ -17,4 +17,4 @@ In fact, what you want: you have 4 letters. I just wanted a short word for my co
 
 ## 
 Utilisez la barre latérale sur la droite pour consulter le wiki >>  
-_Use the sidebar on the right to navigate the wiki >>  _
+_Use the sidebar on the right to navigate the wiki >>_  

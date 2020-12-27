@@ -1,8 +1,13 @@
-      
-Parce qu’une belle trad', ça change une extension…  
+![SPTE](https://www.webaxones.com/spte.png)
 
-SPTE, pour les Super PTE mais également pour les super Traducteurs.
-    
+SPTE… 
+Super Power Translators & Editors
+Super Purist Translators & Editors
+Super Perfectionist Translators & Editors
+…
+In fact, what you want: you have 4 letters.
+
+
     
       
       

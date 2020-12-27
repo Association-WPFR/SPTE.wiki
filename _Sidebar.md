@@ -3,7 +3,7 @@
 **Présentation**
 - [Que fait SPTE](Que-fait-SPTE)
 
-**Comment l’utiliser / How to use it**
+**Comment l’utiliser / _How to use it_**
 
 
 **Contribuer**

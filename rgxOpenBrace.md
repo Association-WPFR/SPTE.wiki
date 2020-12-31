@@ -1,15 +1,12 @@
 ### Accolade ouvrante `{`  
 
 ```javascript
-const rgxOpenBrace = new RegExp(`(?<! |\\${data.openBrace}|^)\\${data.openBrace}(?!\\${data.openBrace})|\\${data.openBrace}(?=[ | ])`, 'gmi');
+const rgxOpenBrace = new RegExp(`(?<! |\\${data.openBrace}|^)\\${data.openBrace}(?!\\${data.openBrace})|\\${data.openBrace}(?=[ |\u00a0])`, 'gmi');
 ```
-(Le caractère 130 est un espace insécable)
-
-      
       
 **Regex générée :**  
 ```
-/(?<! |\{|^)\{(?!\{)|\{(?=[ | ])/gim
+/(?<! |\{|^)\{(?!\{)|\{(?=[ |\u00a0])/gim
 ```  
 
 

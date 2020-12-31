@@ -1,13 +1,12 @@
 ### Signe plus `+`  
   
 ```javascript
-const rgxPlusSign = new RegExp(`(?<! |google|^)\\${data.plusSign}|\\${data.plusSign}(?! |$)`, 'gmi');
+const rgxPlusSign = new RegExp(`(?<!\u00a0|google|^)\\${data.plusSign}|\\${data.plusSign}(?! |$)`, 'gmi');
 ```
-(Le caractère 37 est un espace insécable)  
-
+  
 **Regex générée :**  
 ```
-/(?<! |google|^)\+|\+(?! |$)/gim
+/(?<!\u00a0|google|^)\+|\+(?! |$)/gim
 ```  
 
 **Règle typographique :**  

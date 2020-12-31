@@ -1,14 +1,12 @@
 ### Point d’interrogation `?`  
   
 ```javascript
-const rgxQuestionMark = new RegExp(`(?<! |\\/|\\.php|\\/[a-z0-9\\-\\#\\.\\_]*?|^)\\${data.questionMark}|(?<!\\/|\\.php|\\/[a-z0-9\\-\\#\\.\\_]*?|^)\\${data.questionMark}(?! |$)`, 'gmi');
+const rgxQuestionMark = new RegExp(`(?<!\u00a0|\\/|\\.php|\\/[a-z0-9\\-\\#\\.\\_]*?|^)\\${data.questionMark}|(?<!\\/|\\.php|\\/[a-z0-9\\-\\#\\.\\_]*?|^)\\${data.questionMark}(?! |$)`, 'gmi');
 ```
-(Le caractère 41 est un espace insécable)  
-
 
 **Regex générée :**  
 ```
-/(?<! |\/|\.php|\/[a-z0-9\-\#\.\_]*?|^)\?|(?<!\/|\.php|\/[a-z0-9\-\#\.\_]*?|^)\?(?! |$)/gim
+/(?<!\u00a0|\/|\.php|\/[a-z0-9\-\#\.\_]*?|^)\?|(?<!\/|\.php|\/[a-z0-9\-\#\.\_]*?|^)\?(?! |$)/gim
 ```  
 
 **Règle typographique :**  

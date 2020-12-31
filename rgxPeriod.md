@@ -1,16 +1,12 @@
 ### Point `.`  
 
 ```javascript
-const rgxPeriod = new RegExp(`(?<= | )\\${data.period}(?!${fileExtensions})|(?<![a-zÀ-ú0-9\\${data.period}]*?)\\${data.period}(?=[a-zÀ-ú0-9])|\\${data.period}( $| $)`, 'gmi');
+const rgxPeriod = new RegExp(`(?<= |\u00a0)\\${data.period}(?!${fileExtensions})|(?<![a-zÀ-ú0-9\\${data.period}]*?)\\${data.period}(?=[a-zÀ-ú0-9])|\\${data.period}( $|\u00a0$)`, 'gmi');
 ```
-(Les caractères 37 et 163 sont des espaces insécables)
-  
-  
-      
       
 **Regex générée :**  
 ```
-/(?<= | )\.(?!avi|bak|bat|bin|bmp|css|csv|doc|docx|eot|exe|gif|htaccess|html|ico|jpg|jpeg|js|log|maintenance|mail|mo|mov|mp3|mp4|mpeg|pdf|php|po|pot|png|ppt|psd|ods|rar|rtf|svg|sql|tar|gz|tiff|tif|ttf|txt|vcf|wav|woff|xls|xlsx|xml|zip)|(?<![a-zÀ-ú0-9\.]*?)\.(?=[a-zÀ-ú0-9])|\.( $| $)/gim
+/(?<= |\u00a0)\.(?!avi|bak|bat|bin|bmp|css|csv|doc|docx|eot|exe|gif|htaccess|html|ico|jpg|jpeg|js|log|maintenance|mail|mo|mov|mp3|mp4|mpeg|pdf|php|po|pot|png|ppt|psd|ods|rar|rtf|svg|sql|tar|gz|tiff|tif|ttf|txt|vcf|wav|woff|xls|xlsx|xml|zip)|(?<![a-zÀ-ú0-9\.]*?)\.(?=[a-zÀ-ú0-9])|\.( $|\u00a0$)/gim
 ```  
 
 

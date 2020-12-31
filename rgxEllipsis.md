@@ -1,15 +1,12 @@
 ### Points de suspension `…`  
 
 ```javascript
-const rgxEllipsis = new RegExp(`(?<=[ | ])\\${data.ellipsis}|\\${data.ellipsis}(?=[a-zÀ-ú0-9]| $| $)`, 'gmi');
+const rgxEllipsis = new RegExp(`(?<=[ |\u00a0])\\${data.ellipsis}|\\${data.ellipsis}(?=[a-zÀ-ú0-9]| $|\u00a0$)`, 'gmi');
 ```
-(Les caractères 40 et 98 sont des espaces insécables)
-  
-      
       
 **Regex générée :**  
 ```
-/(?<=[ | ])\…|\…(?=[a-zÀ-ú0-9]| $| $)/gim
+/(?<=[ |\u00a0])\…|\…(?=[a-zÀ-ú0-9]| $|\u00a0$)/gim
 ```  
 
 

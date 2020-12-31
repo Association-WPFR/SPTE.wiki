@@ -1,14 +1,12 @@
 ### Parenthèse ouvrante `(`
 
 ```javascript
-const rgxOpenParenthesis = new RegExp(`(?<![ ]|^)\\${data.openParenthesis}(?!\\%|\\)|s\\)|e\\)|es\\)|nt\\)|vent\\))|(?<!^)\\${data.openParenthesis}(?=[ | ])`, 'gmi');
+const rgxOpenParenthesis = new RegExp(`(?<![ ]|^)\\${data.openParenthesis}(?!\\%|\\)|s\\)|e\\)|es\\)|nt\\)|vent\\))|(?<!^)\\${data.openParenthesis}(?=[ |\u00a0])`, 'gmi');
 ```
-(Le caractère 154 est un espace insécable)  
-  
       
 **Regex générée :**  
 ```
-/(?<![ ]|^)\((?!\%|\)|s\)|e\)|es\)|nt\)|vent\))|(?<!^)\((?=[ | ])/gim
+/(?<![ ]|^)\((?!\%|\)|s\)|e\)|es\)|nt\)|vent\))|(?<!^)\((?=[ |\u00a0])/gim
 ```   
 
 **Règle typographique :**  

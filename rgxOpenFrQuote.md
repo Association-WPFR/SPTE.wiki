@@ -1,14 +1,12 @@
 ### Guillemet français ouvrant `«`  
   
 ```javascript
-const rgxOpenFrQuote = new RegExp(`(?<! |^)${data.openFrQuote}|${data.openFrQuote}(?! |$)`, 'gmi');
+const rgxOpenFrQuote = new RegExp(`(?<! |^)${data.openFrQuote}|${data.openFrQuote}(?!\u00a0|$)`, 'gmi');
 ```
-(Le caractère 86 est un espace insécable)  
-
 
 **Regex générée :**  
 ```
-/(?<! |^)«|«(?! |$)/gim
+/(?<! |^)«|«(?!\u00a0|$)/gim
 ```  
 
 **Règle typographique :**  

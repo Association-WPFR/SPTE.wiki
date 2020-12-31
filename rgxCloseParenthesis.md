@@ -1,16 +1,12 @@
 ### Parenthèse fermante `)`  
   
 ```javascript
-const rgxCloseParenthesis = new RegExp(`(?<= | |\\([a-d]|\\([f-r]|\\([t-z])\\${data.closeParenthesis}|\\${data.closeParenthesis}(?=[a-rt-zÀ-ú0-9]| )`, 'gmi');
+const rgxCloseParenthesis = new RegExp(`(?<= |\u00a0|\\([a-d]|\\([f-r]|\\([t-z])\\${data.closeParenthesis}|\\${data.closeParenthesis}(?=[a-rt-zÀ-ú0-9]|\u00a0)`, 'gmi');
 ```
-(Les caractères 47 et 147 sont des espaces insécables)  
-
-
-     
       
 **Regex générée :**  
 ```
-/(?<= | |\([a-d]|\([f-r]|\([t-z])\)|\)(?=[a-rt-zÀ-ú0-9]| )/gim
+/(?<= |\u00a0|\([a-d]|\([f-r]|\([t-z])\)|\)(?=[a-rt-zÀ-ú0-9]|\u00a0)/gim
 ```  
 
 

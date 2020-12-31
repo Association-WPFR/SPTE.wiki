@@ -1,13 +1,12 @@
 ### Point d’exclamation `!`  
   
 ```javascript
-const rgxExclamationPoint = new RegExp(`(?<! |^)\\${data.exclamationPoint}|\\${data.exclamationPoint}(?! |$)`, 'gmi');
+const rgxExclamationPoint = new RegExp(`(?<!\u00a0|^)\\${data.exclamationPoint}|\\${data.exclamationPoint}(?! |$)`, 'gmi');
 ```
-(Le caractère 45 est un espace insécable)  
-      
+     
 **Regex générée :**  
 ```
-/(?<! |^)\!|\!(?! |$)/gim
+/(?<!\u00a0|^)\!|\!(?! |$)/gim
 ```  
 
 **Règle typographique :**  

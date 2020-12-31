@@ -1,15 +1,12 @@
 ### Crochet fermant `]`  
   
 ```javascript
-const rgxCloseHook = new RegExp(`(?<=[ | ])\\${data.closeHook}|(?<!\\${data.closeHook})\\${data.closeHook}(?=[a-zÀ-ú0-9]| $| $)`, 'gmi');
+const rgxCloseHook = new RegExp(`(?<=[ |\u00a0])\\${data.closeHook}|(?<!\\${data.closeHook})\\${data.closeHook}(?=[a-zÀ-ú0-9]| $|\u00a0$)`, 'gmi');
 ```
-(Les caractères 41 et 125 sont des espaces insécables)  
-
-     
       
 **Regex générée :**  
 ```
-/(?<=[ | ])\]|(?<!\])\](?=[a-zÀ-ú0-9]| $| $)/gim
+/(?<=[ |\u00a0])\]|(?<!\])\](?=[a-zÀ-ú0-9]| $|\u00a0$)/gim
 ```  
 
 

@@ -1,15 +1,12 @@
 ### Accolade fermante `}`  
   
 ```javascript
-const rgxCloseBrace = new RegExp(`(?<=[ | ])\\${data.closeBrace}|(?<!\\${data.closeBrace})\\${data.closeBrace}(?=[a-zÀ-ú0-9]| | $| $)`, 'gmi');
+const rgxCloseBrace = new RegExp(`(?<=[ |\u00a0])\\${data.closeBrace}|(?<!\\${data.closeBrace})\\${data.closeBrace}(?=[a-zÀ-ú0-9]|\u00a0| $|\u00a0$)`, 'gmi');
 ```
-(Les caractères 42, 126 et 131 sont des espaces insécables)  
-
-     
       
 **Regex générée :**  
 ```
-/(?<=[ | ])\}|(?<!\})\}(?=[a-zÀ-ú0-9]| | $| $)/gim
+/(?<=[ |\u00a0])\}|(?<!\})\}(?=[a-zÀ-ú0-9]|\u00a0| $|\u00a0$)/gim
 ```  
 
 

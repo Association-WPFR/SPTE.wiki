@@ -1,14 +1,12 @@
 ### Barre oblique `/`  
 
 ```javascript
-const rgxSlash = new RegExp(`(?<= | )\\${data.slash}(?!\\${data.slash}|\\&gt\\;|\\}{2}|\\]{2})|(?<!\\${data.slash})\\${data.slash}(?= | )`, 'gmi'); 
+const rgxSlash = new RegExp(`(?<= |\u00a0)\\${data.slash}(?!\\${data.slash}|\\&gt\\;|\\}{2}|\\]{2})|(?<!\\${data.slash})\\${data.slash}(?= |\u00a0)`, 'gmi'); 
 ```
-(Les caractères 36 et 136 sont des espaces insécables)
-
       
 **Regex générée :**  
 ```
-/(?<= | )\/(?!\/|\&gt\;|\}{2}|\]{2})|(?<!\/)\/(?= | )/gim
+/(?<= |\u00a0)\/(?!\/|\&gt\;|\}{2}|\]{2})|(?<!\/)\/(?= |\u00a0)/gim
 ```  
 
 **Règle typographique :**  

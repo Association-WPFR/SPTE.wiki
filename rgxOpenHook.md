@@ -1,14 +1,12 @@
 ### Crochet Ouvrant `[`
 
 ```javascript
-const rgxOpenHook = new RegExp(`(?<! |\\${data.openHook}|^)\\${data.openHook}(?!\\${data.openHook})|\\${data.openHook}(?=[ | ])`, 'gmi');
+const rgxOpenHook = new RegExp(`(?<! |\\${data.openHook}|^)\\${data.openHook}(?!\\${data.openHook})|\\${data.openHook}(?=[ |\u00a0])`, 'gmi');
 ```
-(Le caractère 125 est un espace insécable)  
-  
       
 **Regex générée :**  
 ```
-/(?<! |\[|^)\[(?!\[)|\[(?=[ | ])/gim
+/(?<! |\[|^)\[(?!\[)|\[(?=[ |\u00a0])/gim
 ```  
 
 **Règle typographique :**  

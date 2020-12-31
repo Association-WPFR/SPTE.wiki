@@ -1,14 +1,12 @@
 ### Guillemet français fermant `»`  
   
 ```javascript
-const rgxClosingFrQuote = new RegExp(`(?<! )${data.closingFrQuote}|${data.closingFrQuote}(?! |\\.|\\,| \\?| \\!| \\:| \\;|$)`, 'gmi');
+const rgxClosingFrQuote = new RegExp(`(?<!\u00a0)${data.closingFrQuote}|${data.closingFrQuote}(?! |\\.|\\,|\u00a0\\?|\u00a0\\!|\u00a0\\:|\u00a0\\;|$)`, 'gmi');
 ```
-(Les caractères 43, 103, 108, 113, 118 sont des espaces insécables)  
-
 
 **Regex générée :**  
 ```
-/(?<! )»|»(?! |\.|\,| \?| \!| \:| \;|$)/gim
+/(?<!\u00a0)»|»(?! |\.|\,|\u00a0\?|\u00a0\!|\u00a0\:|\u00a0\;|$)/gim
 ```  
 
 **Règle typographique :**  

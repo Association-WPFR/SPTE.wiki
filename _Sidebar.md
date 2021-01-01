@@ -5,7 +5,7 @@
 
 **Comment l’utiliser**
 - [Accéder aux paramètres](Accéder-aux-paramètres)
-- [Les paramètres](les-paramètres)
+- [Les éléments](les-éléments)
 
 **Contribuer**
 

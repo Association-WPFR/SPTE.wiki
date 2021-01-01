@@ -6,7 +6,7 @@ Sur Chrome, l’icône est ajoutée dans la barre d’outils principale du navig
   
 A gauche, l’action de page sur Firefox, à droite, l’action de page sur Chrome :  
 
-![action de page](http://www.spte.webaxones.com/actionPage.png)
+![action de page](http://www.spte.webaxones.com/img/actionPage.png)
 
 Si vous ne voyez pas l’icône d’SPTE, cliquez sur les 3 petits points dans la barre d’adresse sur Firefox, ou sur la pièce de puzzle dans la barre d’outils sur Chrome, et vous devriez pourvoir épingler SPTE afin de le garder toujours visible.  
 
@@ -15,4 +15,9 @@ Ne vous inquiétez pas : l’action de page et donc l’icône s’adapte autom
 Sur Firefox, l’icône disparaitra lorsque vous ne serez plus sur translate.wordpress.org.  
 Sur Chrome, l’icône sera grisée lorsque vous ne serez plus sur translate.wordpress.org.  
 
-Les paramètres se trouvent dans la fenêtre contextuelle de la page d’action.
+Pourquoi garder cette icône toujours accessible ?  
+
+Parce que les paramètres d’SPTE se trouvent dans la fenêtre contextuelle de la page d’action :  
+
+
+![action de page](http://www.spte.webaxones.com/img/paramSPTE.jpg)

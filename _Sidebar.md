@@ -3,8 +3,8 @@
 **Présentation**
 - [Que fait SPTE](Que-fait-SPTE)
 
-**[Comment l’utiliser](Comment-l’utiliser)**
-
+**Comment l’utiliser**
+- [Les paramètres](les-paramètres)
 
 **Contribuer**
 

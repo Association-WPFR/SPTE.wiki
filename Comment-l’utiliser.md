@@ -17,7 +17,7 @@ Sur Chrome, l’icône sera grisée lorsque vous ne serez plus sur translate.wor
 
 Pourquoi garder cette icône toujours accessible ?  
 
-Parce que les paramètres d’SPTE se trouvent dans la fenêtre contextuelle de la page d’action :  
+Parce que les paramètres d’SPTE se trouvent dans la fenêtre contextuelle de la page d’action qui apparait lorsque vous cliquez sur l’icône :  
 
 
 ![action de page](http://www.spte.webaxones.com/img/paramSPTE.jpg)

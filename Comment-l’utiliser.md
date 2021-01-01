@@ -10,7 +10,8 @@ A gauche, l’action de page sur Firefox, à droite, l’action de page sur Chro
 
 Si vous ne voyez pas l’icône d’SPTE, cliquez sur les 3 petits points dans la barre d’adresse sur Firefox, ou sur la pièce de puzzle dans la barre d’outils sur Chrome, et vous devriez pourvoir épingler SPTE afin de le garder toujours visible.  
 
-Ne vous inquiétez pas : l’action de page et donc l’icône s’adapte automatiquement au site sur lequel vous êtes. 
+Ne vous inquiétez pas : l’action de page et donc l’icône s’adapte automatiquement au site sur lequel vous êtes.  
+
 Sur Firefox, l’icône disparaitra lorsque vous ne serez plus sur translate.wordpress.org.  
 Sur Chrome, l’icône sera grisée lorsque vous ne serez plus sur translate.wordpress.org.  
 

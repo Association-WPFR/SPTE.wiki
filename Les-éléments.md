@@ -1,4 +1,4 @@
-Sommaire :  
+## Sommaire :  
 
 * ### [Différences traducteur/éditeur](#Les-%C3%A9l%C3%A9ments#diff%C3%A9rences-traducteur%C3%A9diteur)
 

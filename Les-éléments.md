@@ -2,8 +2,8 @@
 
 * ### [Différences traducteur/éditeur](#Les-%C3%A9l%C3%A9ments#diff%C3%A9rences-traducteur%C3%A9diteur)
 * ### [Éléments d’interface](#Les-%C3%A9l%C3%A9ments#%C3%89l%C3%A9ments-dinterface)
-** ### [Totaux](#totaux)
-** ### [Menu secondaire](#menu-secondaire)
+* ### [Totaux](#totaux)
+* ### [Menu secondaire](#menu-secondaire)
 
 
 ### Différences traducteur/éditeur  

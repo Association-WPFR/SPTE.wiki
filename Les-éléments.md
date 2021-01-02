@@ -74,3 +74,9 @@ Un premier champ de saisie vous permet de vérifier rapidement la cohérence d�
 Les résultats s’affichent dans une fenêtre surgissante (popup) et les touches Entrée et Échappement permettent respectivement d’exécuter le bouton Vérifier, et de fermer la fenêtre surgissante.  
 
 ![Popup cohérence](http://www.spte.webaxones.com/img/popup-coherence.jpg) 
+
+### 2.2.b. Cocher les avertissements en rouge    
+
+![Cocher les avertissements en rouge](http://www.spte.webaxones.com/img/cocher-avertissements-en-rouge.jpg) 
+
+Si vous êtes éditeur, cette case à cocher vous permettra de cocher automatiquement toutes les lignes ayant des avertissements de première importance (en rouge) : les mots déconseillés ou mal orthographiés et les apostrophes droites. Cette option ne permet pas de cocher automatiquement les avertissements sur les caractères car ces derniers doivent obligatoirement être vérifiés (par un humain).

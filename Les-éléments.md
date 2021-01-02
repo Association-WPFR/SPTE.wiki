@@ -64,7 +64,9 @@ SPTE ajoute sous le bloc principal plusieurs contrôles permettant différentes 
 
 Un premier champ de saisie vous permet de vérifier rapidement la cohérence d’une traduction en saisissant le mot en anglais.  
 
-![Cohérence d’une chaîne](http://www.spte.webaxones.com/img/coherence-recherche.jpg) 
+![Cohérence d’une chaîne](http://www.spte.webaxones.com/img/coherence-recherche.jpg)  
+  
 
 Les résultats s’affichent dans une fenêtre surgissante (popup) et les touches Entrée et Échappement permettent respectivement d’exécuter le bouton Vérifier, et de fermer la fenêtre surgissante.  
+
 ![Popup cohérence](http://www.spte.webaxones.com/img/popup-coherence.jpg) 

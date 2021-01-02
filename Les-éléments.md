@@ -23,6 +23,11 @@ L’analyse s’applique uniquement aux lignes de traduction affichées sur la p
 
 L’option « Masquer la légende » vous permettra de masquer le texte de présentation situé sous les totaux qui sert essentiellement à expliquer succinctement les niveaux d’importances des erreurs soulignées par SPTE.  
 Cette option est directement accessible en cliquant sur ce lien dans l’interface et est très utile pour alléger l’interface.  
+  
+Avant :  
 
 ![Option Masquer la légende](http://www.spte.webaxones.com/img/option-masquer-legende.jpg) 
 
+Après :  
+
+![Légende masquée](http://www.spte.webaxones.com/img/legende-masquee.jpg) 

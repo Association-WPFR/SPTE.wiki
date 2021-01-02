@@ -27,6 +27,7 @@ Selon que vous soyez traducteur ou éditeur, l’interface aura quelques différ
 ## 2.1. Le bloc principal
 
 Le principal élément d’interface est le bloc sur fond Lilas apparaissant sous la barre de filtres de Translate.  
+  
 
 ### 2.1.a. Totaux    
 
@@ -52,6 +53,7 @@ Après :
 
 ![Légende masquée](http://www.spte.webaxones.com/img/legende-masquee.jpg) 
   
+  
 
 ### 2.1.b. Menu secondaire    
 

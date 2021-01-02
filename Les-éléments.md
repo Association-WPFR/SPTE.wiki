@@ -7,6 +7,8 @@ Selon que vous soyez traducteur ou éditeur, l’interface aura quelques différ
 
 ### Éléments d’interface    
 
+#### Bloc de contrôle    
+
 Le principal élément d’interface est le bloc sur fond Lilas apparaissant sous la barre de filtres de Translate.  
 
 ![totaux : nombre d’erreurs dans chaque catégorie](http://www.spte.webaxones.com/img/totaux.jpg)  

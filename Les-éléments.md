@@ -6,6 +6,7 @@
 ######                         [2.1.a. Totaux](#21a-totaux-1)
 ######                         [2.1.b. Menu secondaire](#21b-menu-secondaire-1)
 #####             [2.2. Les champs de contrôle supplémentaires](#22-les-champs-de-contrôle-supplémentaires-1)
+######                         [2.2.a. Totaux](#22a-totaux-1)
 
   
 

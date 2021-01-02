@@ -99,5 +99,7 @@ Ces derniers se mettent en effet à jour à chaque saisie de traduction (pour le
 
 Un bouton permettant de remonter en haut de page est disponible en bas à gauche de l’écran.
 
-![Entête fixe](http://www.spte.webaxones.com/img/scroll.jpg) 
+Le bouton « Épingle » disponible dans le menu secondaire vous permet de désactiver l’entête fixe.
+
+![Entête fixe](http://www.spte.webaxones.com/img/defilement.jpg) 
 

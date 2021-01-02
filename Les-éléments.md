@@ -7,7 +7,7 @@ Selon que vous soyez traducteur ou éditeur, l’interface aura quelques différ
 
 ### Éléments d’interface    
 
-#### Bloc de contrôle    
+#### Totaux    
 
 Le principal élément d’interface est le bloc sur fond Lilas apparaissant sous la barre de filtres de Translate.  
 

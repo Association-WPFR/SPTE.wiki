@@ -23,3 +23,5 @@ Mais ça n’est pas suffisant :
 La première, storage, permet de pouvoir enregistrer en local vos paramètres. Sans ça il ne serait juste pas possible de proposer des paramètres.  
 
 La seconde, tabs, permet à l’extension de lire l’URL de l’onglet actif. Parce que même si page_action a fait en sorte que l’icône n’apparaisse que sur translate.wordpress.org, il faut un code spécifique que l’on peut retrouver dans le fichier [background.js](https://github.com/webaxones/spte/blob/master/background.js) qui va déclencher l’affichage de la popup proposant les paramètres, et son masquage ailleurs.
+
+En résumé : SPTE ne fait que comparer l’URL présente dans votre barre d’adresse avec celle de translate.wordpress.org pour savoir si vous êtes sur Translate, ou si vous n’y êtes pas. 

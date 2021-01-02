@@ -5,7 +5,7 @@
 
 **Comment l’utiliser**
 - [Accéder aux paramètres](Accéder-aux-paramètres)
-- [Le fonctionnement d’SPTE](les-éléments)
+- [Le fonctionnement d’SPTE](le-fonctionnement-dspte)
 - [Quelles autorisations demande SPTE](Quelles-autorisations-demande-SPTE-et-pourquoi)
 
 **Contribuer**

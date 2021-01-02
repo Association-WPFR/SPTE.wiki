@@ -12,8 +12,8 @@
 #####             [2.3. Entête fixe](#23-entête-fixe-1)
 #####             [2.4. Les avertissements](#24-les-avertissements-1)
 
-
-
+    
+    
 
 # 1. Différences traducteur/éditeur  
 

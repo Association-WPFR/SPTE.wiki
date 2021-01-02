@@ -80,3 +80,6 @@ Les résultats s’affichent dans une fenêtre surgissante (popup) et les touche
 ![Cocher les avertissements en rouge](http://www.spte.webaxones.com/img/cocher-avertissements-en-rouge.jpg) 
 
 Si vous êtes éditeur, cette case à cocher vous permettra de cocher automatiquement toutes les lignes ayant des avertissements de première importance (en rouge) : les mots déconseillés ou mal orthographiés et les apostrophes droites. Cette option ne permet pas de cocher automatiquement les avertissements sur les caractères car ces derniers doivent obligatoirement être vérifiés (par un humain).
+
+Si vous êtes traducteur, vous ne verrez pas ce champs.
+

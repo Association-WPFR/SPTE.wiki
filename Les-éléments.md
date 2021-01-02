@@ -16,7 +16,7 @@ Selon que vous soyez traducteur ou éditeur, l’interface aura quelques différ
 ![interface](http://www.spte.webaxones.com/img/ux.jpg)  
 
 
-# Interface
+# 2-Interface
 
 ## Le bloc principal
 

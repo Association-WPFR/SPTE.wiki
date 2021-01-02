@@ -2,10 +2,6 @@ Sommaire :
 
 [https://github.com/webaxones/spte/wiki/Les-%C3%A9l%C3%A9ments#diff%C3%A9rences-traducteur%C3%A9diteur](Différences traducteur/éditeur)
 
-[https://github.com/webaxones/spte/wiki/Les-%C3%A9l%C3%A9ments#diff%C3%A9rences-traducteur%C3%A9diteur](Différences traducteur/éditeur)  
-[https://github.com/webaxones/spte/wiki/Les-%C3%A9l%C3%A9ments#%C3%89l%C3%A9ments-dinterface](Éléments d’interface)  
-    [https://github.com/webaxones/spte/wiki/Les-%C3%A9l%C3%A9ments#totaux](Totaux)  
-    [https://github.com/webaxones/spte/wiki/Les-%C3%A9l%C3%A9ments#menu-secondaire](Menu secondaire)  
 
 ### Différences traducteur/éditeur  
 

@@ -1,10 +1,10 @@
 # Sommaire :  
 
-#### [--Différences traducteur/éditeur](#Les-%C3%A9l%C3%A9ments#diff%C3%A9rences-traducteur%C3%A9diteur)
-#### [--Éléments d’interface](#Les-%C3%A9l%C3%A9ments#%C3%89l%C3%A9ments-dinterface)
-#####       [..Le bloc principal](#le-bloc-principal-1)
-######             [...Totaux](#totaux-1)
-######             [...Menu secondaire](#menu-secondaire-1)
+#### [Différences traducteur/éditeur](#Les-%C3%A9l%C3%A9ments#diff%C3%A9rences-traducteur%C3%A9diteur)
+#### [Éléments d’interface](#Les-%C3%A9l%C3%A9ments#%C3%89l%C3%A9ments-dinterface)
+#####       [Le bloc principal](#le-bloc-principal-1)
+######             [Totaux](#totaux-1)
+######             [Menu secondaire](#menu-secondaire-1)
 
   
 

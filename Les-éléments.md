@@ -1,5 +1,6 @@
 Sommaire :  
 
+[Différences traducteur/éditeur](### Différences traducteur/éditeur)
 [### Différences traducteur/éditeur](Différences traducteur/éditeur)
 
 

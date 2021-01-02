@@ -65,10 +65,13 @@ Le menu secondaire composé de pictogrammes permet d’accéder rapidement :
 * D’activer/désactiver l’entête fixe (sticky header)
   
 ![Menu secondaire](http://www.spte.webaxones.com/img/menu-secondaire.jpg) 
+    
   
 ## 2.2. Les champs de contrôle supplémentaires
 
-SPTE ajoute sous le bloc principal plusieurs champs de contrôle permettant différentes actions suivant que vous êtes traducteur ou éditeur.
+SPTE ajoute sous le bloc principal plusieurs champs de contrôle permettant différentes actions suivant que vous êtes traducteur ou éditeur.  
+    
+  
 
 ### 2.2.a. Cohérence d’une traduction    
 
@@ -80,20 +83,23 @@ Un premier champ de saisie vous permet de vérifier rapidement la cohérence d�
 Les résultats s’affichent dans une fenêtre surgissante (popup) et les touches Entrée et Échappement permettent respectivement d’exécuter le bouton Vérifier, et de fermer la fenêtre surgissante.  
 
 ![Popup cohérence](http://www.spte.webaxones.com/img/popup-coherence.jpg) 
-
+    
+  
 ### 2.2.b. Cocher les avertissements en rouge    
 
 ![Cocher les avertissements en rouge](http://www.spte.webaxones.com/img/cocher-avertissements-en-rouge.jpg) 
 
 Si vous êtes éditeur, cette case à cocher vous permettra de cocher automatiquement toutes les lignes ayant des avertissements de première importance (en rouge) : les mots déconseillés ou mal orthographiés et les apostrophes droites. Cette option ne permet pas de cocher automatiquement les avertissements sur les caractères car ces derniers doivent obligatoirement être vérifiés (par un humain).
 
-Si vous êtes traducteur, vous ne verrez pas ce champs.
-
+Si vous êtes traducteur, vous ne verrez pas ce champs.  
+    
+  
 ### 2.2.c. Afficher Tout ou Les avertissements    
 
 ![Afficher Tout ou Les avertissements](http://www.spte.webaxones.com/img/afficher-les-avertissements.jpg) 
 
-Ce bouton radio vous permet de n’afficher que les lignes ayant des avertissements SPTE et de masquer les autres. Par sécurité, si vous êtes éditeur et si vous avez au préalable coché manuellement des lignes dans la table, elles seront automatiquement décochées par SPTE si vous cliquez ensuite sur N’afficher que les avertissements.
+Ce bouton radio vous permet de n’afficher que les lignes ayant des avertissements SPTE et de masquer les autres. Par sécurité, si vous êtes éditeur et si vous avez au préalable coché manuellement des lignes dans la table, elles seront automatiquement décochées par SPTE si vous cliquez ensuite sur N’afficher que les avertissements.  
+    
 
 ## 2.3. Entête fixe
 
@@ -105,6 +111,7 @@ Un bouton permettant de remonter en haut de page est disponible en bas à gauche
 Le bouton « Épingle » disponible dans le menu secondaire vous permet de désactiver l’entête fixe.
 
 ![Entête fixe](http://www.spte.webaxones.com/img/defilement.jpg) 
+    
 
 ## 2.4. Les avertissements
 

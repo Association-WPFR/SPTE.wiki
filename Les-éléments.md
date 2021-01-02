@@ -9,6 +9,7 @@
 ######                         [2.2.a. Cohérence d’une traduction](#22a-cohérence-dune-traduction-1)
 ######                         [2.2.b. Cocher les avertissements en rouge](#22b-cocher-les-avertissements-en-rouge-1)
 ######                         [2.2.c. Afficher Tout ou Les avertissements](#22c-afficher-tout-ou-les-avertissements-1)
+#####             [2.2. Entête fixe](#22-entête-fixe-1)
 
 
 
@@ -58,7 +59,7 @@ Le menu secondaire composé de pictogrammes permet d’accéder rapidement :
 * Au glossaire officiel de la locale sur laquelle vous êtes
 * Aux règles typographiques de la langue française si vous êtes sur la locale fr-FR, sinon vous ne verrez pas ce menu
 * A la page d’analyse de la cohérence de la locale sur laquelle vous êtes
-* D’activer/désactiver le haut de page fixe (sticky header)
+* D’activer/désactiver l’entête fixe (sticky header)
   
 ![Menu secondaire](http://www.spte.webaxones.com/img/menu-secondaire.jpg) 
   
@@ -90,3 +91,11 @@ Si vous êtes traducteur, vous ne verrez pas ce champs.
 ![Afficher Tout ou Les avertissements](http://www.spte.webaxones.com/img/afficher-les-avertissements.jpg) 
 
 Ce bouton radio vous permet de n’afficher que les lignes ayant des avertissements SPTE et de masquer les autres. Par sécurité, si vous êtes éditeur et si vous avez au préalable coché manuellement des lignes dans la table, elles seront automatiquement décochées par SPTE si vous cliquez ensuite sur N’afficher que les avertissements.
+
+## 2.2. Entête fixe
+
+Lorsque vous faites défiler la page, l’entête se fixe au haut de page afin de vous permettre d’avoir toujours accès aux contrôles et aux totaux.
+Ces derniers se mettent en effet à jour à chaque saisie de traduction (pour les traducteurs), à chaque modification de statut (pour les éditeurs).
+
+![Entête fixe](http://www.spte.webaxones.com/img/scroll.jpg) 
+

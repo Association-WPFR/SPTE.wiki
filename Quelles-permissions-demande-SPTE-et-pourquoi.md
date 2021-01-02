@@ -18,6 +18,8 @@ qui demande de n’afficher l’action de page c’est à dire l’icône d’SP
 
 Mais ça n’est pas suffisant : 
 2 permissions spécifiques sont déclarées : 
-`"permissions": ["storage", "tabs"]`  
-La première, storage, permet de pouvoir enregistrer en local vos paramètres. Sans ça il ne serait juste pas possible de proposer des paramètres.
+`"permissions": ["storage", "tabs"]` 
+ 
+La première, storage, permet de pouvoir enregistrer en local vos paramètres. Sans ça il ne serait juste pas possible de proposer des paramètres.  
+
 La seconde, tabs, permet à l’extension de lire l’URL de l’onglet actif. Parce que même si page_action a fait en sorte que l’icône n’apparaisse que sur translate.wordpress.org, il faut un code spécifique que l’on peut retrouver dans le fichier [background.js](https://github.com/webaxones/spte/blob/master/background.js) qui va déclencher l’affichage de la popup proposant les paramètres, et son masquage ailleurs.

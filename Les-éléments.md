@@ -5,7 +5,7 @@
 #####             [2.1. Le bloc principal](#21-le-bloc-principal-1)
 ######                         [2.1.a. Totaux](#21a-totaux-1)
 ######                         [2.1.b. Menu secondaire](#21b-menu-secondaire-1)
-#####             [2.2. Les champs de contrôles supplémentaires](#21-le-bloc-principal-1)
+#####             [2.2. Les champs de contrôles supplémentaires](#22-les-contrôles-supplémentaires-1)
 
   
 

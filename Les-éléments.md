@@ -8,7 +8,7 @@
 #####             [2.2. Les champs de contrôle supplémentaires](#22-les-champs-de-contrôle-supplémentaires-1)
 ######                         [2.2.a. Cohérence d’une traduction](#22a-cohérence-dune-traduction-1)
 ######                         [2.2.b. Cocher les avertissements en rouge](#22b-cocher-les-avertissements-en-rouge-1)
-######                         [2.2.c. Afficher Tout ou Les avertissements](#22c-afficher-tout-ou-les-avertissements-1)
+######                         [2.2.c. Afficher Tout ou Les avertissements](#22c-afficher-tout-ou-les-avertissements-1)
 
 
 

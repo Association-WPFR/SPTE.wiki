@@ -5,20 +5,21 @@
 #####       [Totaux](#totaux-1)
 #####       [Menu secondaire](#menu-secondaire-1)
 
+  
 
 
-### Différences traducteur/éditeur  
+## Différences traducteur/éditeur  
 
 Selon que vous soyez traducteur ou éditeur, l’interface aura quelques différences même si peu nombreuses :  
 
 ![interface](http://www.spte.webaxones.com/img/ux.jpg)  
 
 
-### Éléments d’interface    
+## Éléments d’interface    
 
 Le principal élément d’interface est le bloc sur fond Lilas apparaissant sous la barre de filtres de Translate.  
 
-#### Totaux    
+### Totaux    
 
 En rouge et majuscule est inscrit le nombre total d’éléments à vérifier.  
 En dessous sont indiqués 3 sous-totaux :  
@@ -42,7 +43,7 @@ Après :
 
 ![Légende masquée](http://www.spte.webaxones.com/img/legende-masquee.jpg) 
 
-#### Menu secondaire    
+### Menu secondaire    
 
 Le menu secondaire composé de pictogrammes permet d’accéder rapidement :
 

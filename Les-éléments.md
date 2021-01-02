@@ -106,8 +106,9 @@ Le bouton « Épingle » disponible dans le menu secondaire vous permet de désa
 
 ## 2.4. Les avertissements
 
-Lorsque vous survolez un avertissements, une info-bulle sur fond noir apparait et vous indique quelle est l’erreur possible sur le caractère ou le mot concerné.
+Lorsque vous survolez un avertissements, une info-bulle sur fond noir apparait et vous indique quelle est l’erreur possible sur le caractère ou le mot concerné.  
 Cette info-bulle apparait aussi en naviguant au clavier lorsque l’avertissement prend le focus.
+De même, cette info-bulle est lue par les lecteurs d’écran puisque contenue dans un `aria-label`.
 
 Avertissement sur caractère :  
 ![Avertissement sur caractère](http://www.spte.webaxones.com/img/message.jpg)  

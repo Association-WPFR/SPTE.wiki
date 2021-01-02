@@ -1,7 +1,7 @@
 # Sommaire :  
 
 #### [1. Différences traducteur/éditeur](#1-différences-traducteuréditeur-1)
-#### [2 Interface](#2-interface-1)
+#### [2. Interface](#2-interface-1)
 #####             [2-1 Le bloc principal](#2-1-le-bloc-principal-1)
 ######                         [2-1-a Totaux](#2-1-a-totaux-1)
 ######                         [2-1-b Menu secondaire](#2-1-b-menu-secondaire-1)
@@ -16,7 +16,7 @@ Selon que vous soyez traducteur ou éditeur, l’interface aura quelques différ
 ![interface](http://www.spte.webaxones.com/img/ux.jpg)  
 
 
-# 2 Interface
+# 2. Interface
 
 ## 2-1 Le bloc principal
 

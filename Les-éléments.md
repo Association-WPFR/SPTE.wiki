@@ -10,6 +10,7 @@
 ######                         [2.2.b. Cocher les avertissements en rouge](#22b-cocher-les-avertissements-en-rouge-1)
 ######                         [2.2.c. Afficher Tout ou Les avertissements](#22c-afficher-tout-ou-les-avertissements-1)
 #####             [2.3. Entête fixe](#23-entête-fixe-1)
+#####             [2.4. Les avertissements](#24-les-avertissements-1)
 
 
 
@@ -103,3 +104,13 @@ Le bouton « Épingle » disponible dans le menu secondaire vous permet de désa
 
 ![Entête fixe](http://www.spte.webaxones.com/img/defilement.jpg) 
 
+## 2.4. Les avertissements
+
+Lorsque vous survolez un avertissements, une info-bulle sur fond noir apparait et vous indique quelle est l’erreur possible sur le caractère ou le mot concerné.
+Cette info-bulle apparait aussi en naviguant au clavier lorsque l’avertissement prend le focus.
+
+Avertissement sur caractère :  
+![Avertissement sur caractère](http://www.spte.webaxones.com/img/message.jpg)  
+
+Avertissement sur mot :  
+![Avertissement sur mot](http://www.spte.webaxones.com/img/message2.jpg)  

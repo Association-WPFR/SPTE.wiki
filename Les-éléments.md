@@ -8,8 +8,9 @@
 #####             [2.2. Les champs de contrôle supplémentaires](#22-les-champs-de-contrôle-supplémentaires-1)
 ######                         [2.2.a. Cohérence d’une traduction](#22a-cohérence-dune-traduction-1)
 ######                         [2.2.b. Cocher les avertissements en rouge](#22b-cocher-les-avertissements-en-rouge-1)
+######                         [2.2.c. Afficher Tout ou Les avertissements](#22c-afficher-tout-ou-les-avertissements-1)
 
-  
+
 
 
 # 1. Différences traducteur/éditeur  
@@ -84,3 +85,8 @@ Si vous êtes éditeur, cette case à cocher vous permettra de cocher automatiqu
 
 Si vous êtes traducteur, vous ne verrez pas ce champs.
 
+### 2.2.c. Afficher Tout ou Les avertissements    
+
+![Afficher Tout ou Les avertissements](http://www.spte.webaxones.com/img/afficher-les-avertissements.jpg.jpg) 
+
+Ce bouton radio vous permet de n’afficher que les lignes ayant des avertissements SPTE et de masquer les autres. Par sécurité, si vous êtes éditeur et si vous avez au préalable coché manuellement des lignes dans la table, elles seront automatiquement décochées par SPTE si vous cliquez ensuite sur N’afficher que les avertissements.

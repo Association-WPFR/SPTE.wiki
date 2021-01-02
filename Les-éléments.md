@@ -97,5 +97,7 @@ Ce bouton radio vous permet de n’afficher que les lignes ayant des avertisseme
 Lorsque vous faites défiler la page, l’entête se fixe au haut de page afin de vous permettre d’avoir toujours accès aux contrôles et aux totaux.
 Ces derniers se mettent en effet à jour à chaque saisie de traduction (pour les traducteurs), à chaque modification de statut (pour les éditeurs).
 
+Un bouton permettant de remonter en haut de page est disponible en bas à gauche de l’écran.
+
 ![Entête fixe](http://www.spte.webaxones.com/img/scroll.jpg) 
 

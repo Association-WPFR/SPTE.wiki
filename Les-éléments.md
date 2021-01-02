@@ -1,7 +1,7 @@
 # Sommaire :  
 
 #### [1- Différences traducteur/éditeur](#1--différences-traducteuréditeur-1)
-#### [Éléments d’interface](#Les-%C3%A9l%C3%A9ments#%C3%89l%C3%A9ments-dinterface)
+#### [2- Éléments d’interface](#2--Éléments-dinterface)
 #####             [Le bloc principal](#le-bloc-principal-1)
 ######                         [Totaux](#totaux-1)
 ######                         [Menu secondaire](#menu-secondaire-1)

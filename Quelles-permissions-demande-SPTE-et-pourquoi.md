@@ -9,6 +9,15 @@ La raison en est simple :
 
 Beaucoup des fonctionnalités proposées par une extension navigateur vont dépendre d’API qui ont besoin de permissions.
 
-SPTE ne s’active que sur translate.wordpress.org et pour ce faire, 2 déclarations sont faites dans le [manifest](https://github.com/webaxones/spte/blob/master/manifest.json) :
-`"content_scripts": [{
-		"matches": ["https://translate.wordpress.org/*"],`
+SPTE ne s’active que sur translate.wordpress.org et pour ce faire, 2 déclarations sont faites dans le [manifest](https://github.com/webaxones/spte/blob/master/manifest.json) :  
+`"content_scripts": [{ "matches": ["https://translate.wordpress.org/*"],...`  
+qui demande de n’exécuter le script que sur cette URL  
+  
+et `"page_action": { "show_matches": ["https://translate.wordpress.org/*"]...`  
+qui demande de n’afficher l’action de page c’est à dire l’icône d’SPTE dans la barre d’adresse ou à côté uniquement sur cette URL.  
+
+Mais ça n’est pas suffisant : 
+2 permissions spécifiques sont déclarées : 
+`"permissions": ["storage", "tabs"]`  
+La première, storage, permet de pouvoir enregistrer en local vos paramètres. Sans ça il ne serait juste pas possible de proposer des paramètres.
+La seconde, tabs, permet à l’extension de lire l’URL de l’onglet actif. Parce que même si page_action a fait en sorte que l’icône n’apparaisse que sur translate.wordpress.org, il faut un code spécifique que l’on peut retrouver dans le fichier [background.js](https://github.com/webaxones/spte/blob/master/background.js) qui va déclencher l’affichage de la popup proposant les paramètres, et son masquage ailleurs.

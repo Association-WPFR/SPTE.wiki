@@ -7,9 +7,9 @@ Selon que vous soyez traducteur ou éditeur, l’interface aura quelques différ
 
 ### Éléments d’interface    
 
-#### Totaux    
-
 Le principal élément d’interface est le bloc sur fond Lilas apparaissant sous la barre de filtres de Translate.  
+
+#### Totaux    
 
 En rouge et majuscule est inscrit le nombre total d’éléments à vérifier.  
 En dessous sont indiqués 3 sous-totaux :  
@@ -18,7 +18,6 @@ En dessous sont indiqués 3 sous-totaux :
 * Les caractères à vérifier  
 
 ![totaux : nombre d’erreurs dans chaque catégorie](http://www.spte.webaxones.com/img/totaux.jpg)  
-
 
 Si l’un d’entre eux n’apparait pas, c’est tout simplement qu’il n’y a pas d’éléments de ce type ayant fait remonter un avertissement sur la page.  
 L’analyse s’applique uniquement aux lignes de traduction affichées sur la page en cours. Si vous souhaitez avoir des totaux pour l’ensemble d’une traduction il vous faudra au préalable modifier [vos paramètres sur votre compte Translate](https://translate.wordpress.org/settings/) et paramétrer un nombre d’éléments par page assez important.  
@@ -33,3 +32,14 @@ Avant :
 Après :  
 
 ![Légende masquée](http://www.spte.webaxones.com/img/legende-masquee.jpg) 
+
+#### Menu secondaire    
+
+Le menu secondaire composé de pictogrammes permet d’accéder rapidement :
+
+* Au glossaire officiel de la locale sur laquelle vous êtes
+* Aux règles typographiques de la langue française si vous êtes sur la locale fr-FR, sinon vous ne verrez pas ce menu
+* A la page d’analyse de la cohérence de la locale sur laquelle vous êtes
+* D’activer/désactiver le haut de page fixe (sticky header)
+  
+![Menu secondaire](http://www.spte.webaxones.com/img/menu-secondaire.jpg) 

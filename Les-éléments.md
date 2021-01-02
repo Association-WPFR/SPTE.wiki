@@ -87,6 +87,6 @@ Si vous êtes traducteur, vous ne verrez pas ce champs.
 
 ### 2.2.c. Afficher Tout ou Les avertissements    
 
-![Afficher Tout ou Les avertissements](http://www.spte.webaxones.com/img/afficher-les-avertissements.jpg.jpg) 
+![Afficher Tout ou Les avertissements](http://www.spte.webaxones.com/img/afficher-les-avertissements.jpg) 
 
 Ce bouton radio vous permet de n’afficher que les lignes ayant des avertissements SPTE et de masquer les autres. Par sécurité, si vous êtes éditeur et si vous avez au préalable coché manuellement des lignes dans la table, elles seront automatiquement décochées par SPTE si vous cliquez ensuite sur N’afficher que les avertissements.

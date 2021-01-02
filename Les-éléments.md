@@ -1,6 +1,6 @@
 # Sommaire :  
 
-#### [1-Différences traducteur/éditeur](#1-différences-traducteuréditeur-1)
+#### [1- Différences traducteur/éditeur](#1-différences-traducteuréditeur-1)
 #### [2-Interface](#2-interface-1)
 #####             [Le bloc principal](#le-bloc-principal-1)
 ######                         [Totaux](#totaux-1)
@@ -9,7 +9,7 @@
   
 
 
-# 1-Différences traducteur/éditeur  
+# 1- Différences traducteur/éditeur  
 
 Selon que vous soyez traducteur ou éditeur, l’interface aura quelques différences même si peu nombreuses :  
 

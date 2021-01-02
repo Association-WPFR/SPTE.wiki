@@ -22,7 +22,7 @@ Si l’un d’entre eux n’apparait pas, c’est tout simplement qu’il n’y 
 L’analyse s’applique uniquement aux lignes de traduction affichées sur la page en cours. Si vous souhaitez avoir des totaux pour l’ensemble d’une traduction il vous faudra au préalable modifier [vos paramètres sur votre compte Translate](https://translate.wordpress.org/settings/) et paramétrer un nombre d’éléments par page assez important.  
 
 L’option « Masquer la légende » vous permettra de masquer le texte de présentation situé sous les totaux qui sert essentiellement à expliquer succinctement les niveaux d’importances des erreurs soulignées par SPTE.  
-Cette option est directement accessible en cliquant sur ce lien dans l’interface.  
+Cette option est directement accessible en cliquant sur ce lien dans l’interface et est très utile pour alléger l’interface.  
 
 ![Option Masquer la légende](http://www.spte.webaxones.com/img/option-masquer-legende.jpg) 
 

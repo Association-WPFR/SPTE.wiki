@@ -5,7 +5,7 @@
 #####             [2.1. Le bloc principal](#21-le-bloc-principal-1)
 ######                         [2.1.a. Totaux](#21a-totaux-1)
 ######                         [2.1.b. Menu secondaire](#21b-menu-secondaire-1)
-#####             [2.2. Les champs de contrôles supplémentaires](#22-les-contrôles-supplémentaires-1)
+#####             [2.2. Les champs de contrôle supplémentaires](#22-les-champs-de-contrôle-supplémentaires-1)
 
   
 
@@ -59,9 +59,9 @@ Le menu secondaire composé de pictogrammes permet d’accéder rapidement :
   
 ![Menu secondaire](http://www.spte.webaxones.com/img/menu-secondaire.jpg) 
   
-## 2.2. Les champs de contrôles supplémentaires
+## 2.2. Les champs de contrôle supplémentaires
 
-SPTE ajoute sous le bloc principal plusieurs champs de contrôles permettant différentes actions suivant que vous êtes traducteur ou éditeur.
+SPTE ajoute sous le bloc principal plusieurs champs de contrôle permettant différentes actions suivant que vous êtes traducteur ou éditeur.
 
 ### 2.2.a. Cohérence d’une traduction    
 

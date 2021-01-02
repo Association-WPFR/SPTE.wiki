@@ -1,4 +1,4 @@
-## Sommaire :  
+# Sommaire :  
 
 #### [Différences traducteur/éditeur](#Les-%C3%A9l%C3%A9ments#diff%C3%A9rences-traducteur%C3%A9diteur)
 #### [Éléments d’interface](#Les-%C3%A9l%C3%A9ments#%C3%89l%C3%A9ments-dinterface)
@@ -8,14 +8,16 @@
   
 
 
-## Différences traducteur/éditeur  
+# Différences traducteur/éditeur  
 
 Selon que vous soyez traducteur ou éditeur, l’interface aura quelques différences même si peu nombreuses :  
 
 ![interface](http://www.spte.webaxones.com/img/ux.jpg)  
 
 
-## Éléments d’interface    
+# Éléments d’interface    
+
+## Le bloc principal
 
 Le principal élément d’interface est le bloc sur fond Lilas apparaissant sous la barre de filtres de Translate.  
 
@@ -42,6 +44,7 @@ Avant :
 Après :  
 
 ![Légende masquée](http://www.spte.webaxones.com/img/legende-masquee.jpg) 
+  
 
 ### Menu secondaire    
 
@@ -53,3 +56,11 @@ Le menu secondaire composé de pictogrammes permet d’accéder rapidement :
 * D’activer/désactiver le haut de page fixe (sticky header)
   
 ![Menu secondaire](http://www.spte.webaxones.com/img/menu-secondaire.jpg) 
+  
+## Les contrôles supplémentaires
+
+SPTE ajoute sous le bloc principal plusieurs contrôles permettant différentes actions suivant que vous êtes traducteur ou éditeur.
+
+Un premier champ de saisie vous permet de vérifier rapidement la cohérence d’une traduction en saisissant le mot en anglais.  
+Les résultats s’affichent dans une fenêtre surgissante (popup) et les touches Entrée et Échappement permettent respectivement d’exécuter le bouton Vérifier, et de fermer la fenêtre surgissante.  
+

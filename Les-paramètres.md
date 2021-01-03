@@ -4,7 +4,7 @@ Les paramètres sont regroupés en 2 parties présentées sur 2 onglets : Traduc
 
 # Sommaire
 
-#### [1. Paramètres « Traductions »](#1-paramètres-Traductions-1)
+#### [1. Paramètres « Traductions »](#1-paramètres--Traductions-1)
 #### [2. Interface et fonctionnement](#2-interface-et-fonctionnement-1)
 #####             [2.1. Le bloc principal](#21-le-bloc-principal-1)
     

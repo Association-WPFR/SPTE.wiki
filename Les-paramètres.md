@@ -27,7 +27,8 @@ Permet d’activer ou de désactiver [l’info-bulle sans avertissement](https:/
 
 ![Contraste des textes](http://www.spte.webaxones.com/img/parametres-contraste-textes.jpg)  
   
-Permet d’activer ou de désactiver la modification du contraste des textes.
+Permet d’activer ou de désactiver la modification du contraste des textes.  
+Cette fonctionnalité modifie la couleur de tous les textes afin de leur affecter un rapport de contraste minimum de 4.5:1 (WCAG)  
 
 ## 1.3. Locales supplémentaires  
 
@@ -43,7 +44,7 @@ Le slug est la partie de l’URL qui est unique à une locale.
 
 ![Drapeaux français](http://www.spte.webaxones.com/img/parametres-drapeaux-francais.jpg)  
 
-Permet d’activer ou de désactiver l’affichage des drapeaux français sur certaines parties de Translate, drapeaux servant à mieux repérer la locale dans des tables ou éléments similaires.
+Permet d’activer ou de désactiver l’affichage des drapeaux français sur certaines parties de Translate, drapeaux servant à mieux repérer la locale dans des tables ou éléments similaires.  
 Exemple sur une page de statistiques : 
 
 ![exemple de drapeau français sur une page de statistiques](http://www.spte.webaxones.com/img/exemple-drapeau-francais.jpg)  
@@ -52,6 +53,14 @@ Exemple sur une page de statistiques :
 
 ![Agrandir la page](http://www.spte.webaxones.com/img/parametres-agrandir-page.jpg)  
 
+Par défaut, les tables de traduction sont agrandies à 85% de la taille de l’écran.  
+Mais le corps de page du reste du site translate.wordpress.org ne l’est pas.  
+Ce paramètre permet d'appliquer l’agrandissement reste du site.  
+
 ## 2.3. Largeur maximale  
 
 ![Largeur maximale](http://www.spte.webaxones.com/img/parametres-largeur-max.jpg)  
+
+Ce paramètre est lié au paramètre précédent :  
+Il permet de modifier l’agrandissement effectué sur le corps de page **sur le reste du site**.
+Il ne modifie pas l’agrandissement sur les tables de traduction qui reste à 85%, mais permet d’appliquer un pourcentage spécifique pour le reste du site. Par exemple : 60

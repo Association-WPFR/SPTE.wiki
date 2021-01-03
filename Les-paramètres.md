@@ -20,6 +20,8 @@ Les paramètres sont regroupés en 2 parties présentées sur 2 onglets : Traduc
 ## 1.1. Info-bulle sans avertissement  
 
 ![Info-bulle sans avertissement](http://www.spte.webaxones.com/img/parametres-infobulle-sans-avertissement.jpg)  
+  
+Permet d’activer ou de désactiver [l’info-bulle sans avertissement](https://github.com/webaxones/spte/wiki/Le-fonctionnement-d%E2%80%99SPTE#25-linfo-bulle-sans-avertissement).
 
 ## 1.2. Contraste des textes  
 

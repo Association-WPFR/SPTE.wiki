@@ -43,6 +43,11 @@ Le slug est la partie de l’URL qui est unique à une locale.
 
 ![Drapeaux français](http://www.spte.webaxones.com/img/parametres-drapeaux-francais.jpg)  
 
+Permet d’activer ou de désactiver l’affichage des drapeaux français sur certaines parties de Translate, drapeaux servant à mieux repérer la locale dans des tables ou éléments similaires.
+Exemple sur une page de statistiques : 
+
+![exemple de drapeau français sur une page de statistiques](http://www.spte.webaxones.com/img/exemple-drapeau-francais.jpg)  
+
 ## 2.2. Agrandir la page  
 
 ![Agrandir la page](http://www.spte.webaxones.com/img/parametres-agrandir-page.jpg)  

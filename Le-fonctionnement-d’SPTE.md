@@ -136,3 +136,6 @@ Avertissement sur mot :
 
 Au survol de la dernière cellule d’une ligne de traduction (celle contenant le lien Details) apparait une info-bulle noire affichant la traduction sans les avertissements d’SPTE : 
 Cette information permet de mieux visualiser le texte rédigé par le traducteur car il est parfois difficile de visualiser l’erreur remontée par SPTE. C’est aussi la raison pour laquelle elle s’affiche en dessous de la traduction, pour comparer les 2 textes, celui avec les avertissements, celui sans.
+Le texte est très légèrement agrandi et en blanc sur fond noir pour en améliorer la visibilité.
+
+![info-bulle sans avertissement](http://www.spte.webaxones.com/img/popupnoire.jpg)  

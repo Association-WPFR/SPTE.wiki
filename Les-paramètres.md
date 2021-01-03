@@ -5,8 +5,9 @@ Les paramètres sont regroupés en 2 parties présentées sur 2 onglets : Traduc
 # Sommaire
 
 #### [1. Paramètres « Traductions »](#1-Paramètres--Traductions--1)
+#####             [1.1. Info-bulle sans avertissement](#11-Info-bulle-sans-avertissement-1)
 #### [2. Paramètres « Global »](#2-Paramètres--Global--1)
-#####             [2.1. Le bloc principal](#21-le-bloc-principal-1)
+#####             [2.1. Le bloc principal](#21-le-bloc-principal-1)
     
     
 

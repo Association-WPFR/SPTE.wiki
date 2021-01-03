@@ -62,5 +62,6 @@ Ce paramètre permet d'appliquer l’agrandissement reste du site.
 ![Largeur maximale](http://www.spte.webaxones.com/img/parametres-largeur-max.jpg)  
 
 Ce paramètre est lié au paramètre précédent :  
-Il permet de modifier l’agrandissement effectué sur le corps de page **sur le reste du site**.
-Il ne modifie pas l’agrandissement sur les tables de traduction qui reste à 85%, mais permet d’appliquer un pourcentage spécifique pour le reste du site. Par exemple : 60
+Il permet de modifier l’agrandissement effectué sur le corps de page **sur le reste du site**.  
+Il ne modifie pas l’agrandissement sur les tables de traduction qui reste à 85%, mais permet d’appliquer un pourcentage spécifique pour le reste du site.  
+Par exemple : 60

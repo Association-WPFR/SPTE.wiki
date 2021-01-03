@@ -6,9 +6,12 @@ Les paramètres sont regroupés en 2 parties présentées sur 2 onglets : Traduc
 
 #### [1. Paramètres « Traductions »](#1-Paramètres--Traductions--1)
 #####             [1.1. Info-bulle sans avertissement](#11-Info-bulle-sans-avertissement-1)
+#####             [1.2. Contraste des textes](#12-Contraste-des-textes-1)
+#####             [1.3. Locales supplémentaires](#11-Locales-supplémentaires-1)
 #### [2. Paramètres « Global »](#2-Paramètres--Global--1)
-#####             [2.1. Le bloc principal](#21-le-bloc-principal-1)
-    
+#####             [2.1. Drapeaux français](#21-Drapeaux-français-1)
+#####             [2.2. Agrandir la page](#22-Agrandir-la-page-1)
+#####             [2.3. Largeur maximale](#23-Largeur-maximale-1)    
     
 
 
@@ -26,9 +29,6 @@ Les paramètres sont regroupés en 2 parties présentées sur 2 onglets : Traduc
 
 ![Locales supplémentaires](http://www.spte.webaxones.com/img/parametres-locales-supp.jpg)  
 
-## 1.4. Locales supplémentaires  
-
-![Locales supplémentaires](http://www.spte.webaxones.com/img/parametres-locales-supp.jpg)  
     
 
 # 2. Paramètres « Global »

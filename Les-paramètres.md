@@ -8,31 +8,31 @@ Les paramètres sont regroupés en 2 parties présentées sur 2 onglets : Traduc
 
 ## 1.1. Info-bulle sans avertissement  
 
-![Info-bulle sans avertissement](http://www.spte.webaxones.com/img/parametre-infobulle-sans-avertissement.jpg)  
+![Info-bulle sans avertissement](http://www.spte.webaxones.com/img/parametres-infobulle-sans-avertissement.jpg)  
 
 ## 1.2. Contraste des textes  
 
-![Contraste des textes](http://www.spte.webaxones.com/img/parametre-contraste-textes.jpg)  
+![Contraste des textes](http://www.spte.webaxones.com/img/parametres-contraste-textes.jpg)  
 
 ## 1.3. Locales supplémentaires  
 
-![Locales supplémentaires](http://www.spte.webaxones.com/img/parametre-locales-supp.jpg)  
+![Locales supplémentaires](http://www.spte.webaxones.com/img/parametres-locales-supp.jpg)  
 
 ## 1.4. Locales supplémentaires  
 
-![Locales supplémentaires](http://www.spte.webaxones.com/img/parametre-locales-supp.jpg)  
+![Locales supplémentaires](http://www.spte.webaxones.com/img/parametres-locales-supp.jpg)  
     
 
 # 2. Paramètres « Global »
 
 ## 2.1. Drapeaux français  
 
-![Drapeaux français](http://www.spte.webaxones.com/img/parametre-drapeaux-francais.jpg)  
+![Drapeaux français](http://www.spte.webaxones.com/img/parametres-drapeaux-francais.jpg)  
 
 ## 2.2. Agrandir la page  
 
-![Agrandir la page](http://www.spte.webaxones.com/img/parametre-agrandir-page.jpg)  
+![Agrandir la page](http://www.spte.webaxones.com/img/parametres-agrandir-page.jpg)  
 
 ## 2.3. Largeur maximale  
 
-![Largeur maximale](http://www.spte.webaxones.com/img/parametre-largeur-max.jpg)  
+![Largeur maximale](http://www.spte.webaxones.com/img/parametres-largeur-max.jpg)  

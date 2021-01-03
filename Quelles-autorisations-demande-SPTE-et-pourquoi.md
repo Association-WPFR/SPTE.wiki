@@ -14,7 +14,7 @@ SPTE ne s’active que sur translate.wordpress.org et pour ce faire, 2 déclarat
 qui demande de n’exécuter le script que sur cette URL  
   
 et `"page_action": { "show_matches": ["https://translate.wordpress.org/*"]...`  
-qui demande de n’afficher l’action de page c’est à dire l’icône d’SPTE dans la barre d’adresse ou à côté uniquement sur cette URL.  
+qui demande de n’afficher l’action de page, c’est à dire l’icône d’SPTE dans la barre d’adresse ou à côté, uniquement sur cette URL.  
 
 Mais ça n’est pas suffisant : 
 2 permissions spécifiques sont déclarées : 

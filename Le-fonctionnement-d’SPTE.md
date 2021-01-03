@@ -12,6 +12,7 @@
 #####             [2.3. Entête fixe](#23-entête-fixe-1)
 #####             [2.4. Les avertissements](#24-les-avertissements-1)
 #####             [2.5. L’info-bulle sans avertissement](#25-linfo-bulle-sans-avertissement-1)
+#####             [2.6. Aide sous l’éditeur](#25-aide-sous-léditeur-1)
 
     
     

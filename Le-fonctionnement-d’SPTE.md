@@ -115,7 +115,14 @@ Le bouton « Épingle » disponible dans le menu secondaire vous permet de désa
 
 ## 2.4. Les avertissements
 
-Lorsque vous survolez un avertissements, une info-bulle sur fond noir apparait et vous indique quelle est l’erreur possible sur le caractère ou le mot concerné.  
+Comme vu précédemment dans le paragraphe sur les totaux, SPTE affiche 3 types d’avertissements :   
+
+* Les mots déconseillés ou mal orthographiés
+* Les apostrophes droites
+* Les caractères à vérifier  
+
+Les caractères que vérifie SPTE sont nombreux et listés sur la page des [règles de typographie française](https://fr.wordpress.org/team/handbook/traduire-wordpress-en-francais/les-regles-typographiques-utilisees-pour-la-traduction-de-wp-en-francais/).  
+Lorsque vous survolez un avertissements, une info-bulle sur fond noir apparait et vous indique quelle est l’erreur possible sur le caractère ou le mot concerné en relation avec ces règles, ou le glossaire officiel s’il s’agit d’un mot.  
 Cette info-bulle apparait aussi en naviguant au clavier lorsque l’avertissement prend le focus.
 De même, cette info-bulle est lue par les lecteurs d’écran puisque contenue dans un `aria-label`.
 

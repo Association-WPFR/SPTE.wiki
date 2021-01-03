@@ -140,3 +140,9 @@ Cette information permet de mieux visualiser le texte rédigé par le traducteur
 Le texte est très légèrement agrandi et en blanc sur fond noir pour en améliorer la visibilité.
 
 ![info-bulle sans avertissement](http://www.spte.webaxones.com/img/popupnoire.jpg)  
+    
+## 2.6. Aide sous l’éditeur
+
+Lorsque vous entrez en modification d’une traduction, SPTE ajoute une copie de la traduction avec les avertissements sur fond gris afin de vous permettre de visualiser les erreurs à corriger : 
+
+![aide en modification](http://www.spte.webaxones.com/img/clone.jpg)  

@@ -4,8 +4,8 @@
 - [Que fait SPTE](Que-fait-SPTE)
 
 **Comment l’utiliser**
-- [Accéder aux paramètres](Accéder-aux-paramètres)
 - [Le fonctionnement d’SPTE](Le-fonctionnement-d’SPTE)
+- [Accéder aux paramètres](Accéder-aux-paramètres)
 - [Quelles autorisations demande SPTE](Quelles-autorisations-demande-SPTE-et-pourquoi)
 
 **Contribuer**

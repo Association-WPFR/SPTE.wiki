@@ -131,3 +131,8 @@ Avertissement sur caractère :
 
 Avertissement sur mot :  
 ![Avertissement sur mot](http://www.spte.webaxones.com/img/message2.jpg)  
+
+## 2.5. L’info-bulle sans avertissement  
+
+Au survol de la dernière cellule d’une ligne de traduction (celle contenant le lien Details) apparait une info-bulle noire affichant la traduction sans les avertissements d’SPTE : 
+Cette information permet de mieux visualiser le texte rédigé par le traducteur car il est parfois difficile de visualiser l’erreur remontée par SPTE. C’est aussi la raison pour laquelle elle s’affiche en dessous de la traduction, pour comparer les 2 textes, celui avec les avertissements, celui sans.

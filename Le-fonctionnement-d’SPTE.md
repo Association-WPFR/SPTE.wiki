@@ -11,7 +11,7 @@
 ######                         [2.2.c. Afficher Tout ou Les avertissements](#22c-afficher-tout-ou-les-avertissements-1)
 #####             [2.3. Entête fixe](#23-entête-fixe-1)
 #####             [2.4. Les avertissements](#24-les-avertissements-1)
-#####             [2.5. L’info-bulle sans avertissement](#24-linfo-bulle-sans-avertissement-1)
+#####             [2.5. L’info-bulle sans avertissement](#25-linfo-bulle-sans-avertissement-1)
 
     
     

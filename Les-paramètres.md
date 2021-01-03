@@ -26,11 +26,15 @@ Permet d’activer ou de désactiver [l’info-bulle sans avertissement](https:/
 ## 1.2. Contraste des textes  
 
 ![Contraste des textes](http://www.spte.webaxones.com/img/parametres-contraste-textes.jpg)  
+  
+Permet d’activer ou de désactiver la modification du contraste des textes.
 
 ## 1.3. Locales supplémentaires  
 
 ![Locales supplémentaires](http://www.spte.webaxones.com/img/parametres-locales-supp.jpg)  
-
+  
+Permet d’ajouter des slugs de locales sur lesquelles utiliser SPTE en plus de la locale Française.
+Le slug est la partie de l’URL qui est unique à une locale.  
     
 
 # 2. Paramètres « Global »

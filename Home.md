@@ -6,13 +6,15 @@ Super Purist Translators & Editors
 Super Perfectionist Translators & Editors  
 …  
 In fact, what you want: you have 4 letters. I just wanted a short word for my code folder and prefix.  
+  
+  
 
-Installation:
+### Installation:
 
-Firefox:  
+**Firefox:**  
 https://addons.mozilla.org/fr/firefox/addon/spte/
 
-Chrome:  
+**Chrome:**  
 https://chrome.google.com/webstore/detail/spte/phoglaigilljgehnhjfomdhkgokelgnk
     
       

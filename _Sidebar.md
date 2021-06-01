@@ -8,6 +8,7 @@
 - [Accéder aux paramètres](Accéder-aux-paramètres)
 - [Les paramètres](Les-paramètres)
 - [Quelles autorisations demande SPTE](Quelles-autorisations-demande-SPTE-et-pourquoi)
+- [Compatibilité Dark Reader](Compatibilité-Dark-Reader)
 
 **Contribuer**
 

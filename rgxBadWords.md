@@ -38,7 +38,7 @@ Exemple : « activate » en colonne 1 est différent de sa traduction demand�
 Par contre « cloud » en colonne 1 est équivalent à sa traduction demandée « cloud » en colonne 3, donc « cloud » ne sera pas importé dans SPTE et ne sera donc pas surligné par ce dernier s’il est trouvé dans une traduction française.  
   
 Certains mots posent problème lorsque leur version anglaise existe en français mais pour une autre signification : « change » est différent de sa traduction demandée « modifier » ou « modification », mais il ne doit pourtant pas être surligné s’il est trouvé dans une traduction car il peut-être utilisé en français pour parler de monnaie « taux de change ».  
-Pour ne pas importer ces mots, un mot-clé est ajouté par les GTE dans la colonne 4 du glossaire « spte » afin qu’SPTE le détecte et sache qu’il ne doit pas traiter la ligne concernée.  
+Pour ne pas importer ces mots, un mot-clé est ajouté par les GTE dans la colonne 4 du glossaire (« spte ») afin qu’SPTE le détecte et sache qu’il ne doit pas traiter la ligne concernée.  
 
 
 ***

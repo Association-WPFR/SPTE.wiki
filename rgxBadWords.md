@@ -25,8 +25,6 @@ Un mot de la liste [badWord](https://github.com/webaxones/spte/blob/master/data.
 * un point-virgule `;`
 * un guillemet double `"`
 * une apostrophe droite `'`
-
-**Exceptions :**  
 * si le mot débute la chaîne (il n’est donc précédé de rien)
 * si le mot termine la chaîne (il n’est donc suivi de rien)
 

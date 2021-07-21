@@ -28,7 +28,7 @@ Un mot de la liste [badWord](https://github.com/webaxones/spte/blob/master/data.
 * si le mot débute la chaîne (il n’est donc précédé de rien)
 * si le mot termine la chaîne (il n’est donc suivi de rien)
 
-À cette liste est ajoutée une autre liste de mots, mise à jour à partir du glossaire officiel, une fois par 24h.  
+**À cette liste est ajoutée une autre liste de mots, mise à jour à partir du glossaire officiel, une fois par 24h.**  
 Cette seconde liste est générée ainsi :  
   
 Chaque mot (expression) contenu dans la colonne 1 du glossaire est importé dans SPTE s’il est différent de sa traduction française présente en colonne 3.    

@@ -1,6 +1,7 @@
 ![SPTE](https://www.webaxones.com/spte.png)
 
-SPTE…  
+SPTE…
+Super Project Translation Editors  
 Super Power Translators & Editors  
 Super Purist Translators & Editors  
 Super Perfectionist Translators & Editors  

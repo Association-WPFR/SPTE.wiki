@@ -1,4 +1,4 @@
-![SPTE](https://www.webaxones.com/spte.png)
+![SPTE](https://raw.githubusercontent.com/Association-WPFR/SPTE/master/icons/spte.png)
 
 SPTE…
 Super Project Translation Editors  

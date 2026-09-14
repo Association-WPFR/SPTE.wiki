@@ -4,10 +4,12 @@
 * Super Purist Translators & Editors
 * Super Perfectionist Translators & Editors
 * **Signalement des Pièges Typographiques et d'Écriture**
-* **Sauveur de la Ponctuation et de la Typo Élégante**
-* …  
+…  
 
-Chacun y va de son explication, ce qui est certain c'est que Loïc avait simplement besoin d'un nom court quand il a créé le projet !
+Chacun y va de son explication, ce qui est certain c'est que Loïc avait besoin d'un nom court quand il a créé le repo et pour ses préfixes !
+
+
+
 
 ## Installation
 
@@ -20,6 +22,12 @@ Chacun y va de son explication, ce qui est certain c'est que Loïc avait simplem
     <img src="https://img.shields.io/badge/Chrome_Web_Store-Ajouter_à_Chrome-4285F4?style=for-the-badge&logo=chromewebstore&logoColor=white" alt="Ajouter à Chrome" />
   </a>
 </p>
+
+
+
+
+
+
 
 ## Navigation dans le wiki
 **Utilisez la barre latérale sur la droite pour consulter le wiki >>**  

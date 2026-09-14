@@ -4,7 +4,8 @@
 * Super Purist Translators & Editors
 * Super Perfectionist Translators & Editors
 * **Signalement des Pièges Typographiques et d'Écriture**
-…  
+* **Sauveur de la Ponctuation et de la Typo Élégante**
+* …  
 
 Chacun y va de son explication, ce qui est certain c'est que Loïc avait bvesoin d'un nom court quand il a créé le repo et pour ses préfixes !
 

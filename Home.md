@@ -7,10 +7,7 @@
 * **Sauveur de la Ponctuation et de la Typo Élégante**
 * …  
 
-Chacun y va de son explication, ce qui est certain c'est que Loïc avait bvesoin d'un nom court quand il a créé le repo et pour ses préfixes !
-
-
-
+Chacun y va de son explication, ce qui est certain c'est que Loïc avait simplement besoin d'un nom court quand il a créé le projet !
 
 ## Installation
 
@@ -23,12 +20,6 @@ Chacun y va de son explication, ce qui est certain c'est que Loïc avait bvesoin
     <img src="https://img.shields.io/badge/Chrome_Web_Store-Ajouter_à_Chrome-4285F4?style=for-the-badge&logo=chromewebstore&logoColor=white" alt="Ajouter à Chrome" />
   </a>
 </p>
-
-
-
-
-
-
 
 ## Navigation dans le wiki
 **Utilisez la barre latérale sur la droite pour consulter le wiki >>**  

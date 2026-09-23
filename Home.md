@@ -1,4 +1,4 @@
-# ![SPTE](https://raw.githubusercontent.com/Association-WPFR/SPTE/master/icons/spte.png)
+# ![SPTE](https://raw.githubusercontent.com/Association-WPFR/SPTE/main/public/icons/spte.png)
 
 * Super Power for Translators & Editors
 * Super Purist Translators & Editors

@@ -24,6 +24,6 @@ En fait, l’essentiel : 4 lettres, Loïc voulait juste un mot court pour son 
 
 ## Navigation dans le wiki
 
-**Utilisez la barre latérale sur la droite pour consulter le wiki.**
+**Utilise la barre latérale sur la droite pour consulter le wiki.**
 
 *(English speakers: read [Why is this extension only available for French speakers?](https://github.com/Association-WPFR/SPTE/wiki/Why-is-this-extension-only-available-for-French-speakers%3F).)*

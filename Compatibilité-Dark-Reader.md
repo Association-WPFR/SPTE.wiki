@@ -6,5 +6,5 @@ Mais il est possible de paramétrer Dark Reader pour résoudre ce souci :
 2. Trait du texte à zéro pour la seconde option
 3. Open Sans dans la première option puisqu’il s’agit de la police du site Translate
 
-![param-dark-reader](https://raw.githubusercontent.com/Association-WPFR/SPTE/main/assets/wiki/param-dark-reader.png)
-![resultats-dark-reader](https://raw.githubusercontent.com/Association-WPFR/SPTE/main/assets/wiki/resultats-dark-reader.png)
+![param-dark-reader](https://raw.githubusercontent.com/Association-WPFR/SPTE/main/docs/wiki/param-dark-reader.png)
+![resultats-dark-reader](https://raw.githubusercontent.com/Association-WPFR/SPTE/main/docs/wiki/resultats-dark-reader.png)

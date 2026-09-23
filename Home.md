@@ -1,15 +1,14 @@
-# ![SPTE](https://raw.githubusercontent.com/Association-WPFR/SPTE/main/public/icons/spte.png)
+# ![SPTE](https://raw.githubusercontent.com/Association-WPFR/SPTE/main/public/icons/spte.png)
 
-* Super Power for Translators & Editors
-* Super Purist Translators & Editors
-* Super Perfectionist Translators & Editors
-* **Signalement des Pièges Typographiques et d'Écriture**
-…  
+SPTE…
+* Super Projet de Traducteurs & Éditeurs
+* Super Pouvoir des Traducteurs & Éditeurs
+* Super Puristes Traducteurs & Éditeurs
+* Super Perfectionnistes Traducteurs & Éditeurs
+* **Signalement des Pièges Typographiques et d’Écriture**
+…
 
-Chacun y va de son explication, ce qui est certain c'est que Loïc avait besoin d'un nom court quand il a créé le repo et pour ses préfixes !
-
-
-
+En fait, l’essentiel : 4 lettres, Loïc voulait juste un mot court pour son dossier de code et son préfixe.
 
 ## Installation
 
@@ -23,12 +22,8 @@ Chacun y va de son explication, ce qui est certain c'est que Loïc avait besoin 
   </a>
 </p>
 
-
-
-
-
-
-
 ## Navigation dans le wiki
-**Utilisez la barre latérale sur la droite pour consulter le wiki >>**  
-_Use the sidebar on the right to navigate the wiki in french >>_  
+
+**Utilisez la barre latérale sur la droite pour consulter le wiki.**
+
+*(English speakers: read [Why is this extension only available for French speakers?](https://github.com/Association-WPFR/SPTE/wiki/Why-is-this-extension-only-available-for-French-speakers%3F).)*

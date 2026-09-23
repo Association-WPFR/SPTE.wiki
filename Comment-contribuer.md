@@ -28,7 +28,6 @@ La page des issues est celle sur laquelle tu peux :
 
 ## Comment créer une issue
 En cliquant sur le bouton vert `New Issue`.  
-En écrivant en français.  
 Essaie de mettre un titre explicite afin que l’on puisse retrouver l’issue facilement.  
 Essaie surtout de mettre un exemple dans le corps du message afin qu’il soit simple à reproduire.  
 Si tu as l’URL d’une traduction avec une erreur, indique-la. Si l’erreur a déjà été corrigée, reproduis dans le message le texte qui posait problème.  

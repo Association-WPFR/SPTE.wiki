@@ -3,6 +3,6 @@ La contribution qui m’est indispensable est celle des utilisateurs, c’est-à
 Parce que seuls les utilisateurs peuvent me faire remonter les erreurs de traduction qu’ils rencontrent durant leur travail de validation.  
 Et c’est très simple à faire : [Comment contribuer](Comment-contribuer)
 
-Si tu es développeur, tu peux bien évidemment contribuer à l’amélioration du code en me faisant des issues ou des Pull Requests et en m’expliquant si possible (en français) la correction ou amélioration apportée.
+Si tu es développeur, tu peux bien évidemment contribuer à l’amélioration du code en me faisant des issues ou des Pull Requests et en m’expliquant si possible la correction ou amélioration apportée.
 
 

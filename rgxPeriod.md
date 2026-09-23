@@ -17,13 +17,13 @@ Pas d’espace avant, une espace après.
 * un point `.` précédé par une espace sécable ou insécable  
 
     **Exceptions :**
-    * si il est suivi par une extension listée dans [fileExtensions](https://github.com/Association-WPFR/SPTE/blob/main/utils/rules.js#L56)   
+    * s’il est suivi par une extension listée dans [fileExtensions](https://github.com/Association-WPFR/SPTE/blob/main/utils/rules.js#L56)   
     **Ex :** `.zip`  
 
 * ou un point suivi de chiffres ou de lettres
 
     **Exceptions :**
-    * si il est précédé par des lettres, des chiffres ou des points (cas 1 mais sans les exceptions)    
+    * s’il est précédé par des lettres, des chiffres ou des points (cas 1 mais sans les exceptions)    
     **Ex :** `https://sous.domaine.org`  
 
 * ou un point suivi d’une espace finale sécable ou insécable     

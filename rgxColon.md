@@ -1,5 +1,5 @@
 ### Deux points `:`  
-**La regex vient d’être revue, cette page n’est pas à jour et le sera dans quelques temps.** 
+**La regex vient d’être revue, cette page n’est pas à jour et le sera dans quelque temps.** 
 ```javascript
 const rgxColon = new RegExp(`(?<!\u00a0|&lt;.*?|hh|mm|aaaa|\\d{1}|\\d{2})${data.colon}(?! |\\/{2}|\\d{3}|\\-\\) |\\-\\)\u00a0|\\-\\)$|\\) |\\)\u00a0|\\)$)|(?<!&lt;.*?|hh|mm|aaaa|\\d{1}|\\d{2})${data.colon}(?! |\\/{2}|\\d{3}|\\-\\) |\\-\\)\u00a0|\\-\\)$|\\) |\\)\u00a0|\\)$|$)`, 'gmi');
 ```

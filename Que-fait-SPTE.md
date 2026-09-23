@@ -5,7 +5,7 @@ Cette extension est destinée à faciliter le travail de traduction et de valida
 
 L’ensemble des règles sur lesquelles l’extension se base est disponible à cette adresse : 
 
-[Guide du traduction de WordPress en français](https://fr.wordpress.org/team/handbook/)
+[Guide de la traduction de WordPress en français](https://fr.wordpress.org/team/handbook/)
 
     
     

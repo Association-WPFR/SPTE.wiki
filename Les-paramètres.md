@@ -1,6 +1,6 @@
 Les paramètres sont regroupés en 2 parties présentées sur 2 onglets : Traductions et Global.  
 « Traductions » regroupe les paramètres s’appliquant uniquement aux pages de traductions (celles avec une table listant toutes les traductions).
-« Global » regroupe les paramètres s’appliquant à tout Translate, c’est à dire à translate.wordpress.org  
+« Global » regroupe les paramètres s’appliquant à tout Translate, c’est-à-dire à translate.wordpress.org  
 
 # Sommaire
 
@@ -55,7 +55,7 @@ Exemple sur une page de statistiques :
 
 Par défaut, les tables de traduction sont agrandies à 85% de la taille de l’écran.  
 Mais le corps de page du reste du site translate.wordpress.org ne l’est pas.  
-Ce paramètre permet d’appliquer l’agrandissement reste du site.  
+Ce paramètre permet d’appliquer l’agrandissement au reste du site.  
 
 ## 2.3. Largeur maximale  
 
@@ -63,5 +63,5 @@ Ce paramètre permet d’appliquer l’agrandissement reste du site.
 
 Ce paramètre est lié au paramètre précédent :  
 Il permet de modifier l’agrandissement effectué sur le corps de page **sur le reste du site**.  
-Il ne modifie pas l’agrandissement sur les tables de traduction qui reste à 85%, mais permet d’appliquer un pourcentage spécifique pour le reste du site.  
+Il ne modifie pas l’agrandissement sur les tables de traduction qui restent à 85%, mais permet d’appliquer un pourcentage spécifique pour le reste du site.  
 Par exemple : 60

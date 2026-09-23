@@ -44,7 +44,7 @@ En dessous sont indiqués 3 sous-totaux :
 Si l’un d’entre eux n’apparait pas, c’est tout simplement qu’il n’y a pas d’éléments de ce type ayant fait remonter un avertissement sur la page.  
 L’analyse s’applique uniquement aux lignes de traduction affichées sur la page en cours. Si tu souhaites avoir des totaux pour l’ensemble d’une traduction il te faudra au préalable modifier [tes paramètres sur ton compte Translate](https://translate.wordpress.org/settings/) et paramétrer un nombre d’éléments par page assez important.  
 
-L’option « Masquer la légende » te permettra de masquer le texte de présentation situé sous les totaux qui sert essentiellement à expliquer succinctement les niveaux d’importances des erreurs soulignées par SPTE.  
+L’option « Masquer la légende » te permettra de masquer le texte de présentation situé sous les totaux qui sert essentiellement à expliquer succinctement les niveaux d’importance des erreurs soulignées par SPTE.  
 Cette option est directement accessible en cliquant sur ce lien dans l’interface et est très utile pour alléger l’interface.  
   
 Avant :  
@@ -63,7 +63,7 @@ Le menu secondaire composé de pictogrammes permet d’accéder rapidement :
 
 * Au glossaire officiel de la locale sur laquelle tu es
 * Aux règles typographiques de la langue française si tu es sur la locale fr-FR, sinon tu ne verras pas ce menu
-* A la page d’analyse de la cohérence de la locale sur laquelle tu es
+* À la page d’analyse de la cohérence de la locale sur laquelle tu es
 * D’activer/désactiver l’entête fixe (sticky header)
   
 ![Menu secondaire](https://raw.githubusercontent.com/Association-WPFR/SPTE/main/docs/wiki/menu-secondaire.jpg) 

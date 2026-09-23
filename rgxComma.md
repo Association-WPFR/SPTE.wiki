@@ -16,7 +16,7 @@ Pas d’espace avant, une espace après.
 **Détecte :**  
 * une virgule `,` précédée par une espace sécable ou insécable  
 
-* ou une virgule suivi par des lettres ou une espace finale sécable ou insécable
+* ou une virgule suivie par des lettres ou une espace finale sécable ou insécable
 
 Il est ainsi possible de saisir des virgules précédées et suivies de chiffres      
 **Ex :** `Noto Serif:400,400i,700,700i`  

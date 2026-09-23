@@ -32,7 +32,7 @@ En écrivant en français.
 Essaie de mettre un titre explicite afin que l’on puisse retrouver l’issue facilement.  
 Essaie surtout de mettre un exemple dans le corps du message afin qu’il soit simple à reproduire.  
 Si tu as l’URL d’une traduction avec une erreur, indique-la. Si l’erreur a déjà été corrigée, reproduis dans le message le texte qui posait problème.  
-Il peut s’agit d’un mot à ajouter à la liste des badWords, d’un caractère qu’SPTE n’analyse pas correctement, bref, plus tu laisseras de détails mieux ce sera.
+Il peut s’agir d’un mot à ajouter à la liste des badWords, d’un caractère qu’SPTE n’analyse pas correctement, bref, plus tu laisseras de détails mieux ce sera.
 
 ## Contribuer en tant que développeur
 Depuis la migration vers WXT, plus besoin de charger l’extension à la main dans le navigateur : le mode développement s’en charge.

@@ -3,6 +3,7 @@
 **Présentation**
 - [Que fait SPTE](Que-fait-SPTE)
 - [Why is this extension only available for French speakers?](Why-is-this-extension-only-available-for-French-speakers%3F)
+- [Politique de confidentialité](confidentialite)
 
 **Comment l’utiliser**
 - [Le fonctionnement d’SPTE](Le-fonctionnement-d’SPTE)

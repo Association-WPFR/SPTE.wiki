@@ -93,7 +93,7 @@ Les résultats s’affichent dans une fenêtre surgissante (popup) et les touche
 
 Si tu es éditeur, cette case à cocher te permettra de cocher automatiquement toutes les lignes ayant des avertissements de première importance (en rouge) : les mots déconseillés ou mal orthographiés et les apostrophes droites. Cette option ne permet pas de cocher automatiquement les avertissements sur les caractères car ces derniers doivent obligatoirement être vérifiés (par un humain).
 
-Si tu es traducteur, tu ne verras pas ce champs.  
+Si tu es traducteur, tu ne verras pas ce champ.  
     
   
 ### 2.2.c. Afficher Tout ou Les avertissements    
@@ -124,7 +124,7 @@ Comme vu précédemment dans le paragraphe sur les totaux, SPTE affiche 3 types 
 * Les caractères à vérifier  
 
 Les caractères que vérifie SPTE sont nombreux et listés sur la page des [règles de typographie française](https://fr.wordpress.org/team/handbook/traduire-wordpress-en-francais/les-regles-typographiques-utilisees-pour-la-traduction-de-wp-en-francais/).  
-Lorsque tu survoles un avertissements, une info-bulle sur fond noir apparait et t’indique quelle est l’erreur possible sur le caractère ou le mot concerné en relation avec ces règles, ou le glossaire officiel s’il s’agit d’un mot.  
+Lorsque tu survoles un avertissement, une info-bulle sur fond noir apparait et t’indique quelle est l’erreur possible sur le caractère ou le mot concerné en relation avec ces règles, ou le glossaire officiel s’il s’agit d’un mot.  
 Cette info-bulle apparait aussi en naviguant au clavier lorsque l’avertissement prend le focus.
 De même, cette info-bulle est lue par les lecteurs d’écran puisque contenue dans un `aria-label`.
 

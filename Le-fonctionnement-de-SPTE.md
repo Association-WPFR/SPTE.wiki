@@ -21,7 +21,7 @@
 
 Selon que vous soyez traducteur ou éditeur, l’interface aura quelques différences même si peu nombreuses :  
 
-![interface](https://raw.githubusercontent.com/Association-WPFR/SPTE/refonte/3.0/assets/wiki/ux.jpg)  
+![interface](https://raw.githubusercontent.com/Association-WPFR/SPTE/main/assets/wiki/ux.jpg)  
 
 
 # 2. Interface et fonctionnement
@@ -39,7 +39,7 @@ En dessous sont indiqués 3 sous-totaux :
 * Les apostrophes droites
 * Les caractères à vérifier  
 
-![totaux : nombre d’erreurs dans chaque catégorie](https://raw.githubusercontent.com/Association-WPFR/SPTE/refonte/3.0/assets/wiki/totaux.jpg)  
+![totaux : nombre d’erreurs dans chaque catégorie](https://raw.githubusercontent.com/Association-WPFR/SPTE/main/assets/wiki/totaux.jpg)  
 
 Si l’un d’entre eux n’apparait pas, c’est tout simplement qu’il n’y a pas d’éléments de ce type ayant fait remonter un avertissement sur la page.  
 L’analyse s’applique uniquement aux lignes de traduction affichées sur la page en cours. Si vous souhaitez avoir des totaux pour l’ensemble d’une traduction il vous faudra au préalable modifier [vos paramètres sur votre compte Translate](https://translate.wordpress.org/settings/) et paramétrer un nombre d’éléments par page assez important.  
@@ -49,11 +49,11 @@ Cette option est directement accessible en cliquant sur ce lien dans l’interfa
   
 Avant :  
 
-![Option Masquer la légende](https://raw.githubusercontent.com/Association-WPFR/SPTE/refonte/3.0/assets/wiki/option-masquer-legende.jpg) 
+![Option Masquer la légende](https://raw.githubusercontent.com/Association-WPFR/SPTE/main/assets/wiki/option-masquer-legende.jpg) 
 
 Après :  
 
-![Légende masquée](https://raw.githubusercontent.com/Association-WPFR/SPTE/refonte/3.0/assets/wiki/legende-masquee.jpg) 
+![Légende masquée](https://raw.githubusercontent.com/Association-WPFR/SPTE/main/assets/wiki/legende-masquee.jpg) 
   
   
 
@@ -66,7 +66,7 @@ Le menu secondaire composé de pictogrammes permet d’accéder rapidement :
 * A la page d’analyse de la cohérence de la locale sur laquelle vous êtes
 * D’activer/désactiver l’entête fixe (sticky header)
   
-![Menu secondaire](https://raw.githubusercontent.com/Association-WPFR/SPTE/refonte/3.0/assets/wiki/menu-secondaire.jpg) 
+![Menu secondaire](https://raw.githubusercontent.com/Association-WPFR/SPTE/main/assets/wiki/menu-secondaire.jpg) 
     
   
 ## 2.2. Les champs de contrôle supplémentaires
@@ -79,17 +79,17 @@ SPTE ajoute sous le bloc principal plusieurs champs de contrôle permettant diff
 
 Un premier champ de saisie vous permet de vérifier rapidement la cohérence d’une traduction en saisissant le mot en anglais.  
 
-![Cohérence d’une chaîne](https://raw.githubusercontent.com/Association-WPFR/SPTE/refonte/3.0/assets/wiki/coherence-recherche.jpg)  
+![Cohérence d’une chaîne](https://raw.githubusercontent.com/Association-WPFR/SPTE/main/assets/wiki/coherence-recherche.jpg)  
   
 
 Les résultats s’affichent dans une fenêtre surgissante (popup) et les touches Entrée et Échappement permettent respectivement d’exécuter le bouton Vérifier, et de fermer la fenêtre surgissante.  
 
-![Popup cohérence](https://raw.githubusercontent.com/Association-WPFR/SPTE/refonte/3.0/assets/wiki/popup-coherence.jpg) 
+![Popup cohérence](https://raw.githubusercontent.com/Association-WPFR/SPTE/main/assets/wiki/popup-coherence.jpg) 
     
   
 ### 2.2.b. Cocher les avertissements en rouge    
 
-![Cocher les avertissements en rouge](https://raw.githubusercontent.com/Association-WPFR/SPTE/refonte/3.0/assets/wiki/cocher-avertissements-en-rouge.jpg) 
+![Cocher les avertissements en rouge](https://raw.githubusercontent.com/Association-WPFR/SPTE/main/assets/wiki/cocher-avertissements-en-rouge.jpg) 
 
 Si vous êtes éditeur, cette case à cocher vous permettra de cocher automatiquement toutes les lignes ayant des avertissements de première importance (en rouge) : les mots déconseillés ou mal orthographiés et les apostrophes droites. Cette option ne permet pas de cocher automatiquement les avertissements sur les caractères car ces derniers doivent obligatoirement être vérifiés (par un humain).
 
@@ -98,7 +98,7 @@ Si vous êtes traducteur, vous ne verrez pas ce champs.
   
 ### 2.2.c. Afficher Tout ou Les avertissements    
 
-![Afficher Tout ou Les avertissements](https://raw.githubusercontent.com/Association-WPFR/SPTE/refonte/3.0/assets/wiki/afficher-les-avertissements.jpg) 
+![Afficher Tout ou Les avertissements](https://raw.githubusercontent.com/Association-WPFR/SPTE/main/assets/wiki/afficher-les-avertissements.jpg) 
 
 Ce bouton radio vous permet de n’afficher que les lignes ayant des avertissements SPTE et de masquer les autres. Par sécurité, si vous êtes éditeur et si vous avez au préalable coché manuellement des lignes dans la table, elles seront automatiquement décochées par SPTE si vous cliquez ensuite sur N’afficher que les avertissements.  
     
@@ -112,7 +112,7 @@ Un bouton permettant de remonter en haut de page est disponible en bas à gauche
 
 Le bouton « Épingle » disponible dans le menu secondaire vous permet de désactiver l’entête fixe.
 
-![Entête fixe](https://raw.githubusercontent.com/Association-WPFR/SPTE/refonte/3.0/assets/wiki/defilement.jpg) 
+![Entête fixe](https://raw.githubusercontent.com/Association-WPFR/SPTE/main/assets/wiki/defilement.jpg) 
     
 
 ## 2.4. Les avertissements
@@ -129,10 +129,10 @@ Cette info-bulle apparait aussi en naviguant au clavier lorsque l’avertissemen
 De même, cette info-bulle est lue par les lecteurs d’écran puisque contenue dans un `aria-label`.
 
 Avertissement sur caractère :  
-![Avertissement sur caractère](https://raw.githubusercontent.com/Association-WPFR/SPTE/refonte/3.0/assets/wiki/message.jpg)  
+![Avertissement sur caractère](https://raw.githubusercontent.com/Association-WPFR/SPTE/main/assets/wiki/message.jpg)  
 
 Avertissement sur mot :  
-![Avertissement sur mot](https://raw.githubusercontent.com/Association-WPFR/SPTE/refonte/3.0/assets/wiki/message2.jpg)  
+![Avertissement sur mot](https://raw.githubusercontent.com/Association-WPFR/SPTE/main/assets/wiki/message2.jpg)  
 
 ## 2.5. L’info-bulle sans avertissement  
 
@@ -140,10 +140,10 @@ Au survol de la dernière cellule d’une ligne de traduction (celle contenant l
 Cette information permet de mieux visualiser le texte rédigé par le traducteur car il est parfois difficile de visualiser l’erreur remontée par SPTE. C’est aussi la raison pour laquelle elle s’affiche en dessous de la traduction, pour comparer les 2 textes, celui avec les avertissements, celui sans.
 Le texte est très légèrement agrandi et en blanc sur fond noir pour en améliorer la visibilité.
 
-![info-bulle sans avertissement](https://raw.githubusercontent.com/Association-WPFR/SPTE/refonte/3.0/assets/wiki/popupnoire.jpg)  
+![info-bulle sans avertissement](https://raw.githubusercontent.com/Association-WPFR/SPTE/main/assets/wiki/popupnoire.jpg)  
     
 ## 2.6. Aide sous l’éditeur
 
 Lorsque vous entrez en modification d’une traduction, SPTE ajoute une copie de la traduction avec les avertissements sur fond gris afin de vous permettre de visualiser les erreurs à corriger : 
 
-![aide en modification](https://raw.githubusercontent.com/Association-WPFR/SPTE/refonte/3.0/assets/wiki/clone.jpg)  
+![aide en modification](https://raw.githubusercontent.com/Association-WPFR/SPTE/main/assets/wiki/clone.jpg)  

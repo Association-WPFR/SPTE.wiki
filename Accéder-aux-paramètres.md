@@ -4,7 +4,7 @@ Sur Chrome, l’icône est ajoutée dans la barre d’outils principale du navig
   
 A gauche, l’action de page sur Firefox, à droite, l’action de page sur Chrome :  
 
-![action de page](https://raw.githubusercontent.com/Association-WPFR/SPTE/refonte/3.0/assets/wiki/actionPage.png)
+![action de page](https://raw.githubusercontent.com/Association-WPFR/SPTE/main/assets/wiki/actionPage.png)
 
 Si vous ne voyez pas l’icône d’SPTE, cliquez sur les 3 petits points dans la barre d’adresse sur Firefox, ou sur la pièce de puzzle dans la barre d’outils sur Chrome, et vous devriez pourvoir épingler SPTE afin de le garder toujours visible.  
 
@@ -18,4 +18,4 @@ Pourquoi garder cette icône toujours accessible ?
 Parce que les paramètres d’SPTE se trouvent dans la fenêtre contextuelle de la page d’action qui apparait lorsque vous cliquez sur l’icône :  
 
 
-![action de page](https://raw.githubusercontent.com/Association-WPFR/SPTE/refonte/3.0/assets/wiki/paramSPTE.jpg)
+![action de page](https://raw.githubusercontent.com/Association-WPFR/SPTE/main/assets/wiki/paramSPTE.jpg)

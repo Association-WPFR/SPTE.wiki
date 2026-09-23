@@ -6,16 +6,16 @@ A gauche, l’action de page sur Firefox, à droite, l’action de page sur Chro
 
 ![action de page](https://raw.githubusercontent.com/Association-WPFR/SPTE/main/docs/wiki/actionPage.png)
 
-Si vous ne voyez pas l’icône d’SPTE, cliquez sur les 3 petits points dans la barre d’adresse sur Firefox, ou sur la pièce de puzzle dans la barre d’outils sur Chrome, et vous devriez pourvoir épingler SPTE afin de le garder toujours visible.  
+Si tu ne vois pas l’icône d’SPTE, clique sur les 3 petits points dans la barre d’adresse sur Firefox, ou sur la pièce de puzzle dans la barre d’outils sur Chrome, et tu devrais pourvoir épingler SPTE afin de le garder toujours visible.  
 
-Ne vous inquiétez pas : l’action de page et donc l’icône s’adapte automatiquement au site sur lequel vous êtes.  
+Ne t’inquiète pas : l’action de page et donc l’icône s’adapte automatiquement au site sur lequel tu es.  
 
-Sur Firefox, l’icône disparaitra lorsque vous ne serez plus sur translate.wordpress.org.  
-Sur Chrome, l’icône sera grisée lorsque vous ne serez plus sur translate.wordpress.org.  
+Sur Firefox, l’icône disparaitra lorsque tu ne seras plus sur translate.wordpress.org.  
+Sur Chrome, l’icône sera grisée lorsque tu ne seras plus sur translate.wordpress.org.  
 
 Pourquoi garder cette icône toujours accessible ?  
 
-Parce que les paramètres d’SPTE se trouvent dans la fenêtre contextuelle de la page d’action qui apparait lorsque vous cliquez sur l’icône :  
+Parce que les paramètres d’SPTE se trouvent dans la fenêtre contextuelle de la page d’action qui apparait lorsque tu cliques sur l’icône :  
 
 
 ![action de page](https://raw.githubusercontent.com/Association-WPFR/SPTE/main/docs/wiki/paramSPTE.jpg)

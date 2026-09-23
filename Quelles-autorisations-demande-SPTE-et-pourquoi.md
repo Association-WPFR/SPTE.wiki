@@ -1,9 +1,9 @@
-Lors de l’installation d’SPTE, votre navigateur vous demandera des autorisations ou permissions qui sont visibles sur la page Firefox de l’extension ([Permissions](https://addons.mozilla.org/fr/firefox/addon/spte/)).
+Lors de l’installation d’SPTE, ton navigateur te demandera des autorisations ou permissions qui sont visibles sur la page Firefox de l’extension ([Permissions](https://addons.mozilla.org/fr/firefox/addon/spte/)).
 
 * Accéder aux onglets du navigateur
-* Accéder à vos données pour translate.wordpress.org
+* Accéder à tes données pour translate.wordpress.org
 
-Le message en relation dépendra du navigateur mais ressemblera à ceci : « Cette extension a besoin de consulter votre historique de navigation »
+Le message en relation dépendra du navigateur mais ressemblera à ceci : « Cette extension a besoin de consulter ton historique de navigation »
 
 La raison en est simple :
 
@@ -21,8 +21,8 @@ Mais ça n’est pas suffisant :
 2 permissions spécifiques sont déclarées dans [`wxt.config.js`](https://github.com/Association-WPFR/SPTE/blob/main/wxt.config.js) :
 `permissions: ['storage', 'tabs']`
 
-La première, storage, permet de pouvoir enregistrer en local vos paramètres. Sans ça il ne serait juste pas possible de proposer des paramètres.
+La première, storage, permet de pouvoir enregistrer en local tes paramètres. Sans ça il ne serait juste pas possible de proposer des paramètres.
 
 La seconde, tabs, permet à l’extension de lire l’URL de l’onglet actif. C’est ce code de `background.js` qui compare cette URL à translate.wordpress.org pour activer ou désactiver l’icône et déclencher l’affichage de la popup des paramètres.
 
-**En résumé :** SPTE ne fait que comparer l’URL présente dans votre barre d’adresse avec celle de translate.wordpress.org pour savoir si vous êtes sur Translate, ou si vous n’y êtes pas et exécute son code et affiche l’icône et la popup des paramètres en fonction.
+**En résumé :** SPTE ne fait que comparer l’URL présente dans ta barre d’adresse avec celle de translate.wordpress.org pour savoir si tu es sur Translate, ou si tu n’y es pas et exécute son code et affiche l’icône et la popup des paramètres en fonction.

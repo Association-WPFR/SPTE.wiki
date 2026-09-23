@@ -13,7 +13,7 @@ L’ensemble des règles sur lesquelles l’extension se base est disponible à 
     
 
 
-Si vous souhaitez comprendre comment SPTE analyse chaque caractère, consultez la page des [Expressions régulières](Les-expressions-régulières) :   
-Vous n’avez pas besoin d’être développeur pour comprendre ces pages : repérez le caractère qui vous intéresse et consultez sa page dédiée.
-Vous y trouverez la règle typographique, la manière dont SPTE détecte les erreurs, et les exceptions mises en place.
+Si tu souhaites comprendre comment SPTE analyse chaque caractère, consulte la page des [Expressions régulières](Les-expressions-régulières) :   
+Tu n’as pas besoin d’être développeur pour comprendre ces pages : repère le caractère qui t’intéresse et consulte sa page dédiée.
+Tu y trouveras la règle typographique, la manière dont SPTE détecte les erreurs, et les exceptions mises en place.
 

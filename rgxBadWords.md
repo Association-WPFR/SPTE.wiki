@@ -17,7 +17,7 @@ Les traducteurs doivent suivre les indications du [glossaire officiel](https://t
 
 **Détecte :**  
 
-Un mot de la liste [badWord](https://github.com/webaxones/spte/blob/master/data.js#L2) (essentiellement des fautes de frappe) qui est précédé et suivi par :  
+Un mot de la liste [badWord](https://github.com/Association-WPFR/SPTE/blob/main/utils/rules.js#L2) (essentiellement des fautes de frappe) qui est précédé et suivi par :  
 * un espace sécable ou insécable
 * une virgule `,`
 * un point `.`

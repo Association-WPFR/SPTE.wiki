@@ -1,12 +1,12 @@
-Les expressions régulières sont situées dans le fichier [regex.js](https://github.com/webaxones/spte/blob/master/regex.js)
+Les expressions régulières sont situées dans le fichier [rules.js](https://github.com/Association-WPFR/SPTE/blob/main/utils/rules.js)
 
-Elles traitent les données en provenance de la constante `data` déclarée dans le fichier [data.js](https://github.com/webaxones/spte/blob/master/data.js)
+Elles traitent les données en provenance de la constante `data` déclarée dans ce même fichier (ancien fichier data.js fusionné dans rules.js depuis la migration WXT)
 
-Juste avant d’être traitées, les données sont échappées par la fonction `escapeRegExp` : 
+Juste avant d’être traitées, les données sont échappées par la fonction `escapeRegExp` : 
 
 ```javascript
-function escapeRegExp(data) {  
-    return data.replace(/[-[\]{}()*+?.,\\^$|#\s]/gm, '\\$&');  
+function escapeRegExp(str) {  
+    return str.replace(/[-[\]{}()*+?.,\\^$|#\s]/gm, '\\$&');  
 }
 ```
 

@@ -17,7 +17,7 @@ Pas d’espace avant, une espace après.
 * un point `.` précédé par une espace sécable ou insécable  
 
     **Exceptions :**
-    * si il est suivi par une extension listée dans [fileExtensions](https://github.com/webaxones/spte/blob/master/data.js#L90)   
+    * si il est suivi par une extension listée dans [fileExtensions](https://github.com/Association-WPFR/SPTE/blob/main/utils/rules.js#L56)   
     **Ex :** `.zip`  
 
 * ou un point suivi de chiffres ou de lettres

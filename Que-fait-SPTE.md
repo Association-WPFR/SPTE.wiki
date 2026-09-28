@@ -1,4 +1,4 @@
-SPTE est une WebExtension utilisable sur les navigateurs [Firefox](https://addons.mozilla.org/fr/firefox/addon/spte/) et [Chrome](https://chrome.google.com/webstore/detail/spte/phoglaigilljgehnhjfomdhkgokelgnk?hl=fr) et fonctionnant exclusivement sur https://translate.wordpress.org/.
+SPTE est une WebExtension utilisable sur les navigateurs [Firefox](https://addons.mozilla.org/fr/firefox/addon/spte/) et [Chrome](https://chromewebstore.google.com/detail/spte/iemhkjiajghnamjfdhaejclbffnfhhkh?hl=fr) et fonctionnant exclusivement sur https://translate.wordpress.org/.
 
 
 Cette extension est destinée à faciliter le travail de traduction et de validation des traductions en français dans l’environnement WordPress en soulignant des erreurs typographiques et des mots déconseillés par le glossaire officiel.

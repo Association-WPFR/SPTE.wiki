@@ -13,6 +13,8 @@
 #####             [2.4. Les avertissements](#24-les-avertissements-1)
 #####             [2.5. L’info-bulle sans avertissement](#25-linfo-bulle-sans-avertissement-1)
 #####             [2.6. Aide sous l’éditeur](#26-aide-sous-léditeur-1)
+#### [3. GlotDict & SPTE](#3-glotdict--spte-1)
+#### [4. uBlock Origin peut bloquer l’extension](#4-ublock-origin-peut-bloquer-lextension-1)
 
     
     
@@ -147,3 +149,14 @@ Le texte est très légèrement agrandi et en blanc sur fond noir pour en améli
 Lorsque tu entres en modification d’une traduction, SPTE ajoute une copie de la traduction avec les avertissements sur fond gris afin de te permettre de visualiser les erreurs à corriger : 
 
 ![aide en modification](https://raw.githubusercontent.com/Association-WPFR/SPTE/main/docs/wiki/clone.jpg)  
+
+# 3. GlotDict & SPTE
+
+SPTE n'est pas destiné à remplacer GlotDict, mais à afficher des alertes spécifiques à la langue française. Les deux extensions sont complémentaires : GlotDict aide à la saisie d'une traduction, SPTE permet de contrôler ensuite si une traduction respecte les règles mises en place par l'équipe française.
+
+> [!NOTE]
+> SPTE travaille en profondeur sur la colonne des traductions et force par compatibilité certains paramètres internes de GlotDict. GlotDict évoluant de son côté, cette compatibilité peut nécessiter une mise à jour ponctuelle de SPTE.
+
+# 4. uBlock Origin peut bloquer l'extension
+
+Il peut être nécessaire de désactiver l'extension uBlock Origin sur translate.wordpress.org dans certains cas, en ajoutant une exception pour cette URL. Toute extension bloquant les scripts peut avoir besoin du même processus.
